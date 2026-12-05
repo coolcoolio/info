@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:46:56.255Z",
+  "generatedAt": "2026-12-05T07:41:03.478Z",
   "archiveAfterDays": 4,
   "dropAfterDays": 45,
   "totalStored": 400,
@@ -7,7 +7,7 @@
     {
       "title": "Hermes Agent",
       "ok": true,
-      "count": 42,
+      "count": 41,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
     {
       "title": "ChatGPT and Gemini",
       "ok": true,
-      "count": 89,
+      "count": 88,
       "error": null
     },
     {
@@ -61,20 +61,20 @@
     {
       "title": "Hamburg",
       "ok": true,
-      "count": 98,
+      "count": 96,
       "error": null
     },
     {
       "title": "Norderstedt",
       "ok": true,
-      "count": 73,
+      "count": 68,
       "error": null
     },
     {
       "title": "Sci-Fi Serien und Filme",
-      "ok": true,
-      "count": 100,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429"
     }
   ]
 }
