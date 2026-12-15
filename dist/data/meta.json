@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-14T06:24:18.562Z",
+  "generatedAt": "2026-12-15T05:01:36.493Z",
   "archiveAfterDays": 4,
   "dropAfterDays": 45,
   "totalStored": 400,
   "sourceStatuses": [
     {
       "title": "Hermes Agent",
-      "ok": true,
-      "count": 42,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429"
     },
     {
       "title": "OpenClaw",
       "ok": true,
-      "count": 92,
+      "count": 91,
       "error": null
     },
     {
       "title": "Claude and Claude Code",
-      "ok": true,
-      "count": 98,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429"
     },
     {
       "title": "ChatGPT and Gemini",
       "ok": true,
-      "count": 85,
+      "count": 95,
       "error": null
     },
     {
@@ -42,9 +42,9 @@
     },
     {
       "title": "Tech Gadgets",
-      "ok": true,
-      "count": 100,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429"
     },
     {
       "title": "Nutrition Science",
@@ -61,13 +61,13 @@
     {
       "title": "Hamburg",
       "ok": true,
-      "count": 94,
+      "count": 98,
       "error": null
     },
     {
       "title": "Norderstedt",
       "ok": true,
-      "count": 75,
+      "count": 74,
       "error": null
     },
     {
