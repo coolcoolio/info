@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-15T05:01:36.493Z",
+  "generatedAt": "2026-12-16T03:42:50.285Z",
   "archiveAfterDays": 4,
   "dropAfterDays": 45,
   "totalStored": 400,
   "sourceStatuses": [
     {
       "title": "Hermes Agent",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 45,
+      "error": null
     },
     {
       "title": "OpenClaw",
       "ok": true,
-      "count": 91,
+      "count": 92,
       "error": null
     },
     {
       "title": "Claude and Claude Code",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 98,
+      "error": null
     },
     {
       "title": "ChatGPT and Gemini",
       "ok": true,
-      "count": 95,
+      "count": 92,
       "error": null
     },
     {
@@ -42,9 +42,9 @@
     },
     {
       "title": "Tech Gadgets",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100,
+      "error": null
     },
     {
       "title": "Nutrition Science",
@@ -61,7 +61,7 @@
     {
       "title": "Hamburg",
       "ok": true,
-      "count": 98,
+      "count": 101,
       "error": null
     },
     {
