@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:06:24.443Z",
+  "generatedAt": "2026-12-19T14:06:57.381Z",
   "archiveAfterDays": 4,
   "dropAfterDays": 45,
   "totalStored": 400,
@@ -19,13 +19,13 @@
     {
       "title": "Claude and Claude Code",
       "ok": true,
-      "count": 99,
+      "count": 100,
       "error": null
     },
     {
       "title": "ChatGPT and Gemini",
       "ok": true,
-      "count": 95,
+      "count": 94,
       "error": null
     },
     {
@@ -48,9 +48,9 @@
     },
     {
       "title": "Nutrition Science",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100,
+      "error": null
     },
     {
       "title": "Trump Politics",
@@ -61,13 +61,13 @@
     {
       "title": "Hamburg",
       "ok": true,
-      "count": 99,
+      "count": 97,
       "error": null
     },
     {
       "title": "Norderstedt",
       "ok": true,
-      "count": 81,
+      "count": 80,
       "error": null
     },
     {
