@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:01:42.896Z",
+  "generatedAt": "2026-12-20T23:31:05.146Z",
   "archiveAfterDays": 4,
   "dropAfterDays": 45,
   "totalStored": 400,
@@ -7,7 +7,7 @@
     {
       "title": "Hermes Agent",
       "ok": true,
-      "count": 43,
+      "count": 41,
       "error": null
     },
     {
@@ -19,13 +19,13 @@
     {
       "title": "Claude and Claude Code",
       "ok": true,
-      "count": 100,
+      "count": 99,
       "error": null
     },
     {
       "title": "ChatGPT and Gemini",
       "ok": true,
-      "count": 95,
+      "count": 96,
       "error": null
     },
     {
@@ -42,9 +42,9 @@
     },
     {
       "title": "Tech Gadgets",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100,
+      "error": null
     },
     {
       "title": "Nutrition Science",
@@ -54,27 +54,27 @@
     },
     {
       "title": "Trump Politics",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100,
+      "error": null
     },
     {
       "title": "Hamburg",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100,
+      "error": null
     },
     {
       "title": "Norderstedt",
       "ok": true,
-      "count": 82,
+      "count": 83,
       "error": null
     },
     {
       "title": "Sci-Fi Serien und Filme",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100,
+      "error": null
     }
   ]
 }
