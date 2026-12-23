@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:17:04.562Z",
+  "generatedAt": "2026-12-23T00:27:05.941Z",
   "items": [
     {
       "id": "CBMi1wFBVV95cUxQNjU0bkhZLUtIOEdVdTJkd0Mzc2JEN0M3aG9LSFBkMDNMSUtBTEZSMzFiSVF3Z25aV2dwalB0RjNHUTQ3RnZ2Y1FHTDZMNmc4dFJocmQwM0VMbFFFckMtNERHbmNZdEhvRE95WWo0WG01cFF0SzhYWl9idG95b0NZbHZYSTBuUnRsRDYyN3ZZcE5ySmQ5YnRDWnVFbV96TmpPQUpWVmE4OHVBTkZPZnRwajBJa3ZEUXcxQWVpY3VjX2E1RVRyZzN3SWRITUg0V29oVTI4MjlhRQ",
@@ -18,28 +18,8 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNjU0bkhZLUtIOEdVdTJkd0Mzc2JEN0M3aG9LSFBkMDNMSUtBTEZSMzFiSVF3Z25aV2dwalB0RjNHUTQ3RnZ2Y1FHTDZMNmc4dFJocmQwM0VMbFFFckMtNERHbmNZdEhvRE95WWo0WG01cFF0SzhYWl9idG95b0NZbHZYSTBuUnRsRDYyN3ZZcE5ySmQ5YnRDWnVFbV96TmpPQUpWVmE4OHVBTkZPZnRwajBJa3ZEUXcxQWVpY3VjX2E1RVRyZzN3SWRITUg0V29oVTI4MjlhRQ?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
-    },
-    {
-      "id": "CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ",
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution - VentureBeat",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5\" target=\"_blank\">Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
-      "publishedAt": "2026-12-21T19:55:50.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQT",
-      "score": 95,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
-      "firstSeenAt": "2026-12-22T02:07:37.863Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 3
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
       "id": "CBMioAFBVV95cUxQeVpmaGw5VHRISlNEWE93bndzVUQ5SzdyVU5QUWJzTjJZbWxDSjJaT3V2RUUyak5qLUdYVGdZcGlKcjB0LWtsajhBbEFYbWtQR3RYZ1NtcFREdEtiYW1oSl8zbHBjQjVkN09vSkNhN2pnc0FlM3ZRSUdZbDVFWHRtMWlkMjRHczc2d2otdlhQSHVJdWlDbkg1aEtTXzdiLXJm0gGmAUFVX3lxTE80WEloei16TUJBWnB0Nk01amJ2SHFHVnNUX1kwVWxmV2V0QTJkMnRXcnJyY0UwNzlZaEg5MnotMC1mQlpGUmM0emUzbVJVZmJMY3R2RnA4SEszUGQtcU9XNUFHdHNPbm1QaXlOTHdXUHpEcHl3WUZFQkFLQTlHSXhWa3h1MDdkTXAzdFcwdnNOZjJWVlBXRmhsVG1GNll4MXpIeXVhd0E",
@@ -58,8 +38,8 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVpmaGw5VHRISlNEWE93bndzVUQ5SzdyVU5QUWJzTjJZbWxDSjJaT3V2RUUyak5qLUdYVGdZcGlKcjB0LWtsajhBbEFYbWtQR3RYZ1NtcFREdEtiYW1oSl8zbHBjQjVkN09vSkNhN2pnc0FlM3ZRSUdZbDVFWHRtMWlkMjRHczc2d2otdlhQSHVJdWlDbkg1aEtTXzdiLXJm0gGmAUFVX3lxTE80WEloei16TUJBWnB0Nk01amJ2SHFHVnNUX1kwVWxmV2V0QTJkMnRXcnJyY0UwNzlZaEg5MnotMC1mQlpGUmM0emUzbVJVZmJMY3R2RnA4SEszUGQtcU9XNUFHdHNPbm1QaXlOTHdXUHpEcHl3WUZFQkFLQTlHSXhWa3h1MDdkTXAzdFcwdnNOZjJWVlBXRmhsVG1GNll4MXpIeXVhd0E?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
       "id": "CBMiowFBVV95cUxOWTVPekNSYmlOMGZydDlXRnpOV3l6WXY3ekg0b09uYU5kQi12SHhrdHlXN3lqNmhFZFhqMXJIWERFYUhTeWYySkF1RGZmRFgtVExxckQ0bWxoYTlXS09CVVZlNWE2QmRvTFRxRlpFdGc0em40Ynpwb1lWR1JnaU12bTJjNFdRVkFNdnczZnd0YnhKdkF2bF9MNWg4cXJkd3p4MERZ0gGjAUFVX3lxTFBXMzNaRk9qaUM3YXVMTGtWNFlQZDctelB6VExVRGE1b2FjSDZVOUZmUEI0bDh3UERISUwxWFM5Z2lENDZ2akhvVVdTZWNDRkhYVWtaWTFKckNOYy1NX0pwMWNwZkphb0ZkODNRbWw2V3BJclVwX1g5cFVLUUI5X2dZWWpkUkFKOElsTHFXd1lCUzFhMnM2Vzh1X2lqX2MySFpjcnc",
@@ -98,8 +78,8 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aYTlvamk1REctWmFKczlCUDNWSDZVMEs0czZ1OHZlWlNjT2VPU25Wa05mOVhQdjB4NENn?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
       "id": "CBMikwJBVV95cUxQdGZiR2JzdkgyNG9MVHQ0LWNQREFyLUhmb0xIQk1PWWZYX1c3M2N5RTFWU2Mzc09LTG9fMGpzcEptOVlVZFNDSy1vYldqNTQxR2RHVEY4T21ZZ08tbUJWUVRRSTAwajBVQlpwaXA1eUNqVUxkcmNldUNpM0VyUmJwMGxEc25fNjNET1RsZmNxdjZXdUU3ODNQOUp2ZEI1UnZUMk5nWjNtVjNlMkgxUTh0R2UwdzZBNmxJczA0eTdNNUt1MG5LMmtMSVdQVWJNdzQxd2lsb1NRR0lGYnB6Si1xTjg2TGVRNUdxMUNaX3luc3M5TEtUUUZUZXBqRjR3NHFnRHJySUh0SDZ0TUpYR1J6NkE1c9IBmAJBVV95cUxQaHlhNk12dEc0c1pjZHJVX3NrV1A1WU1NNXo2aFc2eXFaQ0hzX0ZqRU5OaXBwWjdCZjR5REpUUlR5WXdfbXQ5MDRveWpEVFZJOEJ0czJJZlJqeWZDdXJwT0tSemdlVGJuUzNTT1RQYnhMbldaVnpZdE5KSG90dkY2d1lUT0RrbVFGdG5FVDVjV1ltYVFmTkd0SHpwSDlNMlU5eXRYZ0ZOZGJ1a0xJSHozR2U2RVBZS1lkNVk4WkRpV09PWUhYdm9lNDc2ZUNvcXpYM2k4bXNZNEF6OGlEbnVFanpoVGg3TFBOcFRFRzUzRUFTbnc2WnJKdEw3VFJPOU9ab1JnMVdhQUFwVlFSazc3STZzVGk2UU5W",
@@ -114,7 +94,7 @@
         "Claude Code"
       ],
       "blurb": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxQdGZiR2JzdkgyNG9MVHQ0LWNQREFyLUhmb0xIQk1PWWZYX1c3M2N5RTFWU2Mzc09LTG9fMGpzcEptOVlVZFNDSy1vYldqNTQxR2RHVEY4T21ZZ08tbUJWUVRRSTAwajBVQlpwaXA1eUNqVUxkcmNldUNpM0VyUm",
-      "score": 89,
+      "score": 87,
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQdGZiR2JzdkgyNG9MVHQ0LWNQREFyLUhmb0xIQk1PWWZYX1c3M2N5RTFWU2Mzc09LTG9fMGpzcEptOVlVZFNDSy1vYldqNTQxR2RHVEY4T21ZZ08tbUJWUVRRSTAwajBVQlpwaXA1eUNqVUxkcmNldUNpM0VyUmJwMGxEc25fNjNET1RsZmNxdjZXdUU3ODNQOUp2ZEI1UnZUMk5nWjNtVjNlMkgxUTh0R2UwdzZBNmxJczA0eTdNNUt1MG5LMmtMSVdQVWJNdzQxd2lsb1NRR0lGYnB6Si1xTjg2TGVRNUdxMUNaX3luc3M5TEtUUUZUZXBqRjR3NHFnRHJySUh0SDZ0TUpYR1J6NkE1c9IBmAJBVV95cUxQaHlhNk12dEc0c1pjZHJVX3NrV1A1WU1NNXo2aFc2eXFaQ0hzX0ZqRU5OaXBwWjdCZjR5REpUUlR5WXdfbXQ5MDRveWpEVFZJOEJ0czJJZlJqeWZDdXJwT0tSemdlVGJuUzNTT1RQYnhMbldaVnpZdE5KSG90dkY2d1lUT0RrbVFGdG5FVDVjV1ltYVFmTkd0SHpwSDlNMlU5eXRYZ0ZOZGJ1a0xJSHozR2U2RVBZS1lkNVk4WkRpV09PWUhYdm9lNDc2ZUNvcXpYM2k4bXNZNEF6OGlEbnVFanpoVGg3TFBOcFRFRzUzRUFTbnc2WnJKdEw3VFJPOU9ab1JnMVdhQUFwVlFSazc3STZzVGk2UU5W?oc=5",
       "firstSeenAt": "2026-12-22T11:32:07.034Z",
@@ -134,7 +114,7 @@
         "Claude Code"
       ],
       "blurb": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQNFdkTGFFcDRsaTRrdVpHX1VvRENtZGp1NnMwODN4ZnFpakxNNG5LaHA1VUF0U0wxelFCaTlnYnVnVXY3MGxZQ2NEdC16djRFXzViNGxSN2kxQlVsVFlZN1M0bzR2TEMzaERmbGo5VWdoZnBjN1ZsNnFSVGh0T1",
-      "score": 89,
+      "score": 87,
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNFdkTGFFcDRsaTRrdVpHX1VvRENtZGp1NnMwODN4ZnFpakxNNG5LaHA1VUF0U0wxelFCaTlnYnVnVXY3MGxZQ2NEdC16djRFXzViNGxSN2kxQlVsVFlZN1M0bzR2TEMzaERmbGo5VWdoZnBjN1ZsNnFSVGh0T1llb0VrTnluVEY0aVg2MXdKbXJUd1doc1FJUlpIenc4d0NTa0Zqd2FtbGFWVlV4dWlpZUFJR01BRXFIUFBVSnhlYzZhaFotNlVKVG5ZbV8?oc=5",
       "firstSeenAt": "2026-12-22T11:32:07.034Z",
@@ -154,31 +134,91 @@
         "Claude Code"
       ],
       "blurb": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS",
-      "score": 89,
+      "score": 87,
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
       "firstSeenAt": "2026-12-22T02:07:37.863Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 3
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 4
     },
     {
-      "id": "CBMi8wFBVV95cUxNR3Zhenk3ejJ2NnhFb0pGTDVCQXNjNWFzVWM1ZTdnTWMzaXo3UHpPSEZic0NhOXdNNjM0WUZwblBoN1hQVGtFOXZSaHJRd2dEMFpsUU1vSTBvRE1PYTRLUUR2cXZOUTRoN1JvRmJNaFJKRVZxX0hVaDVjX3RYc1ZjWmt1ZGY3Z2tqNDBrOEpkblNmYkFsVWhqOWtiV0ZSSi1RWWstSXFIS3I4cVBHR1c4eWJoMkJVUXhJUnRycEdqcjM3RzNqUU5MdlJYSWNCZXhCN21GcmtpVnJUVHlEYWluYUNWRXc0Y2xqN0pjc3U0MHN5Ymc",
-      "title": "Anthropic revises Claude Constitution to curb AI agent misuse - The Lufkin Daily News",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR3Zhenk3ejJ2NnhFb0pGTDVCQXNjNWFzVWM1ZTdnTWMzaXo3UHpPSEZic0NhOXdNNjM0WUZwblBoN1hQVGtFOXZSaHJRd2dEMFpsUU1vSTBvRE1PYTRLUUR2cXZOUTRoN1JvRmJNaFJKRVZxX0hVaDVjX3RYc1ZjWmt1ZGY3Z2tqNDBrOEpkblNmYkFsVWhqOWtiV0ZSSi1RWWstSXFIS3I4cVBHR1c4eWJoMkJVUXhJUnRycEdqcjM3RzNqUU5MdlJYSWNCZXhCN21GcmtpVnJUVHlEYWluYUNWRXc0Y2xqN0pjc3U0MHN5Ymc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR3Zhenk3ejJ2NnhFb0pGTDVCQXNjNWFzVWM1ZTdnTWMzaXo3UHpPSEZic0NhOXdNNjM0WUZwblBoN1hQVGtFOXZSaHJRd2dEMFpsUU1vSTBvRE1PYTRLUUR2cXZOUTRoN1JvRmJNaFJKRVZxX0hVaDVjX3RYc1ZjWmt1ZGY3Z2tqNDBrOEpkblNmYkFsVWhqOWtiV0ZSSi1RWWstSXFIS3I4cVBHR1c4eWJoMkJVUXhJUnRycEdqcjM3RzNqUU5MdlJYSWNCZXhCN21GcmtpVnJUVHlEYWluYUNWRXc0Y2xqN0pjc3U0MHN5Ymc?oc=5\" target=\"_blank\">Anthropic revises Claude Constitution to curb AI agent misuse</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Lufkin Daily News</font>",
-      "publishedAt": "2026-12-21T19:17:16.000Z",
+      "id": "CBMijgFBVV95cUxQc0VWN3dvMThwVHRzUlc4djdoUmlkNTg2SUNSUnBJMUJNNGROM3A3QU5PeE5hd1RlSHZFYXNNMVFaUjFKVDVGMFNINldDRXBZMDNJOG5SYUxHYmdOYVFlLUstbUlLdHpTeFFiNFJwdFpYd2VaRmQtd3VveDFUakNNTV9nNmJPU0YwejJIeXFB",
+      "title": "Anthropic Posts 222 Claude-Authored Crypto Notes to GitHub - AI Weekly",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0VWN3dvMThwVHRzUlc4djdoUmlkNTg2SUNSUnBJMUJNNGROM3A3QU5PeE5hd1RlSHZFYXNNMVFaUjFKVDVGMFNINldDRXBZMDNJOG5SYUxHYmdOYVFlLUstbUlLdHpTeFFiNFJwdFpYd2VaRmQtd3VveDFUakNNTV9nNmJPU0YwejJIeXFB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0VWN3dvMThwVHRzUlc4djdoUmlkNTg2SUNSUnBJMUJNNGROM3A3QU5PeE5hd1RlSHZFYXNNMVFaUjFKVDVGMFNINldDRXBZMDNJOG5SYUxHYmdOYVFlLUstbUlLdHpTeFFiNFJwdFpYd2VaRmQtd3VveDFUakNNTV9nNmJPU0YwejJIeXFB?oc=5\" target=\"_blank\">Anthropic Posts 222 Claude-Authored Crypto Notes to GitHub</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AI Weekly</font>",
+      "publishedAt": "2026-12-22T22:59:22.000Z",
       "sourceName": "Claude and Claude Code",
       "category": "AI Models",
       "tags": [
         "Claude",
         "Claude Code"
       ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR3Zhenk3ejJ2NnhFb0pGTDVCQXNjNWFzVWM1ZTdnTWMzaXo3UHpPSEZic0NhOXdNNjM0WUZwblBoN1hQVGtFOXZSaHJRd2dEMFpsUU1vSTBvRE1PYTRLUUR2cXZOUTRoN1JvRmJNaFJKRVZxX0hVaDVjX3RYc1",
-      "score": 87,
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0VWN3dvMThwVHRzUlc4djdoUmlkNTg2SUNSUnBJMUJNNGROM3A3QU5PeE5hd1RlSHZFYXNNMVFaUjFKVDVGMFNINldDRXBZMDNJOG5SYUxHYmdOYVFlLUstbUlLdHpTeFFiNFJwdFpYd2VaRmQtd3VveDFUak",
+      "score": 86,
       "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR3Zhenk3ejJ2NnhFb0pGTDVCQXNjNWFzVWM1ZTdnTWMzaXo3UHpPSEZic0NhOXdNNjM0WUZwblBoN1hQVGtFOXZSaHJRd2dEMFpsUU1vSTBvRE1PYTRLUUR2cXZOUTRoN1JvRmJNaFJKRVZxX0hVaDVjX3RYc1ZjWmt1ZGY3Z2tqNDBrOEpkblNmYkFsVWhqOWtiV0ZSSi1RWWstSXFIS3I4cVBHR1c4eWJoMkJVUXhJUnRycEdqcjM3RzNqUU5MdlJYSWNCZXhCN21GcmtpVnJUVHlEYWluYUNWRXc0Y2xqN0pjc3U0MHN5Ymc?oc=5",
-      "firstSeenAt": "2026-12-22T02:07:37.863Z",
-      "lastSeenAt": "2026-12-22T02:07:37.863Z",
+      "key": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0VWN3dvMThwVHRzUlc4djdoUmlkNTg2SUNSUnBJMUJNNGROM3A3QU5PeE5hd1RlSHZFYXNNMVFaUjFKVDVGMFNINldDRXBZMDNJOG5SYUxHYmdOYVFlLUstbUlLdHpTeFFiNFJwdFpYd2VaRmQtd3VveDFUakNNTV9nNmJPU0YwejJIeXFB?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMiqAFBVV95cUxPT2s5dVlpLXMzdzFYU2w2T0xCMVBfLWYxVDVKWnhUREJoZlRlSXFZTVJORGlReVdHczVCYXI4d2FiSHdRTU1mcnJXM1cyYkU4S2dTZjFKOVZ3VDFoUndLQ2dkdy16SnBOcko3TU1TVDRDaHR5eUlodUpJblZpdjIzclVqMnlnNk5oam9sWDlyVU9GenB5cTlMcUt5X3ZVamxqcDJpMHBXT2M",
+      "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2s5dVlpLXMzdzFYU2w2T0xCMVBfLWYxVDVKWnhUREJoZlRlSXFZTVJORGlReVdHczVCYXI4d2FiSHdRTU1mcnJXM1cyYkU4S2dTZjFKOVZ3VDFoUndLQ2dkdy16SnBOcko3TU1TVDRDaHR5eUlodUpJblZpdjIzclVqMnlnNk5oam9sWDlyVU9GenB5cTlMcUt5X3ZVamxqcDJpMHBXT2M?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2s5dVlpLXMzdzFYU2w2T0xCMVBfLWYxVDVKWnhUREJoZlRlSXFZTVJORGlReVdHczVCYXI4d2FiSHdRTU1mcnJXM1cyYkU4S2dTZjFKOVZ3VDFoUndLQ2dkdy16SnBOcko3TU1TVDRDaHR5eUlodUpJblZpdjIzclVqMnlnNk5oam9sWDlyVU9GenB5cTlMcUt5X3ZVamxqcDJpMHBXT2M?oc=5\" target=\"_blank\">Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNET</font>",
+      "publishedAt": "2026-12-22T20:31:25.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2s5dVlpLXMzdzFYU2w2T0xCMVBfLWYxVDVKWnhUREJoZlRlSXFZTVJORGlReVdHczVCYXI4d2FiSHdRTU1mcnJXM1cyYkU4S2dTZjFKOVZ3VDFoUndLQ2dkdy16SnBOcko3TU1TVDRDaHR5eUlodUpJblZpdj",
+      "score": 84,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2s5dVlpLXMzdzFYU2w2T0xCMVBfLWYxVDVKWnhUREJoZlRlSXFZTVJORGlReVdHczVCYXI4d2FiSHdRTU1mcnJXM1cyYkU4S2dTZjFKOVZ3VDFoUndLQ2dkdy16SnBOcko3TU1TVDRDaHR5eUlodUpJblZpdjIzclVqMnlnNk5oam9sWDlyVU9GenB5cTlMcUt5X3ZVamxqcDJpMHBXT2M?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ",
+      "title": "Bluehost All Access plan offers ChatGPT, Claude, Gemini, and Grok for $20/mo - TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5\" target=\"_blank\">Bluehost All Access plan offers ChatGPT, Claude, Gemini, and Grok for $20/mo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechRadar</font>",
+      "publishedAt": "2026-12-22T19:40:00.000Z",
+      "sourceName": "ChatGPT and Gemini",
+      "category": "AI Models",
+      "tags": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYk",
+      "score": 83,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT1V2X1N6YUZNQ1lrSjU0a1JYX21YU0UzOXNOaXRMYkx4cEZCWWVuc0xZRDJGUUZIVE16RHFndlgwMjNHRlo4VVJDMnRab2c4X3p1clVGTFo0QTNhTDlEdG5udEMzYkZrQ2k5QWh3S1lQWXVpVjQ2algyX1hFYktZQk1LUlRXMG5RMkdxVzh1X3FYMFpOSElCbVFCSlViSzNOM0NaMUFqc282dWxINlVnTXNWSURYa3NWZ3NlTTZmWlhNdEZ1a2JzOUxGcFdaT0IydFJjLXZjR0NpZnRSWVhXRG5yNjg0S2tFZGRkNQ?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMiogFBVV95cUxOWmt2QWFBRmdDalB0Z0pBNUkwdFltSWtDVnpZYWhDamhhYjdOZmEwUFlTN1ZEUFpqOUI2S2RsdFp5TGhMTW9pVnBBdEh6UmRWc3VPdkRRTWtUNFZrTXo4VU1ZOGlsenB5N3lxR1FONmUyNkFVUUFDSWZoS2Rqc05wdHpVQVhVUm5nWXdFRkF4OFFDemxsS3A3UXgweWFicDlTVXc",
+      "title": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmt2QWFBRmdDalB0Z0pBNUkwdFltSWtDVnpZYWhDamhhYjdOZmEwUFlTN1ZEUFpqOUI2S2RsdFp5TGhMTW9pVnBBdEh6UmRWc3VPdkRRTWtUNFZrTXo4VU1ZOGlsenB5N3lxR1FONmUyNkFVUUFDSWZoS2Rqc05wdHpVQVhVUm5nWXdFRkF4OFFDemxsS3A3UXgweWFicDlTVXc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmt2QWFBRmdDalB0Z0pBNUkwdFltSWtDVnpZYWhDamhhYjdOZmEwUFlTN1ZEUFpqOUI2S2RsdFp5TGhMTW9pVnBBdEh6UmRWc3VPdkRRTWtUNFZrTXo4VU1ZOGlsenB5N3lxR1FONmUyNkFVUUFDSWZoS2Rqc05wdHpVQVhVUm5nWXdFRkF4OFFDemxsS3A3UXgweWFicDlTVXc?oc=5\" target=\"_blank\">Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "publishedAt": "2026-12-22T21:10:14.000Z",
+      "sourceName": "ChatGPT and Gemini",
+      "category": "AI Models",
+      "tags": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmt2QWFBRmdDalB0Z0pBNUkwdFltSWtDVnpZYWhDamhhYjdOZmEwUFlTN1ZEUFpqOUI2S2RsdFp5TGhMTW9pVnBBdEh6UmRWc3VPdkRRTWtUNFZrTXo4VU1ZOGlsenB5N3lxR1FONmUyNkFVUUFDSWZoS2Rqc0",
+      "score": 81,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmt2QWFBRmdDalB0Z0pBNUkwdFltSWtDVnpZYWhDamhhYjdOZmEwUFlTN1ZEUFpqOUI2S2RsdFp5TGhMTW9pVnBBdEh6UmRWc3VPdkRRTWtUNFZrTXo4VU1ZOGlsenB5N3lxR1FONmUyNkFVUUFDSWZoS2Rqc05wdHpVQVhVUm5nWXdFRkF4OFFDemxsS3A3UXgweWFicDlTVXc?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
       "seenCount": 1
     },
     {
@@ -194,12 +234,12 @@
         "Gemini"
       ],
       "blurb": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMNDlTc3BMRWZjSlNfTnFmOUhyV3lCcWQ5NnhzMC1EY2g4amxrMXZFdXJObXgxOWZ6TkxDRl9XdGwzenE2ajF6ZWh3UUExZDZ6MVNValZiNkZuZEU1TXliT3BR?oc=5\" target=\"_blank\">ChatGPT, Claude",
-      "score": 83,
+      "score": 81,
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMNDlTc3BMRWZjSlNfTnFmOUhyV3lCcWQ5NnhzMC1EY2g4amxrMXZFdXJObXgxOWZ6TkxDRl9XdGwzenE2ajF6ZWh3UUExZDZ6MVNValZiNkZuZEU1TXliT3BR?oc=5",
       "firstSeenAt": "2026-12-22T11:32:07.034Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 2
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 3
     },
     {
       "id": "CBMiqAFBVV95cUxOMDdoYWlwekg2OHpIcU4wWm1ubDZOX25fUDBrdVNlX0tJOFhCNDNHakV1N1NleV85ZV9XRmV3LTZzNGExaTBnYlhRMndrOFFrSU9NLW51VVlkV3I3T1JxbEFYZmZXMTZkNXVvemtmcHlxTVB1a3VQWFhQWXFObUVacmlvS29wMWxXYTFvZkF1YkpZYm04ZlNfLXduaWotbmFhaHZQTFp2MVk",
@@ -214,12 +254,12 @@
         "Gemini"
       ],
       "blurb": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDdoYWlwekg2OHpIcU4wWm1ubDZOX25fUDBrdVNlX0tJOFhCNDNHakV1N1NleV85ZV9XRmV3LTZzNGExaTBnYlhRMndrOFFrSU9NLW51VVlkV3I3T1JxbEFYZmZXMTZkNXVvemtmcHlxTVB1a3VQWFhQWXFObU",
-      "score": 83,
+      "score": 81,
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDdoYWlwekg2OHpIcU4wWm1ubDZOX25fUDBrdVNlX0tJOFhCNDNHakV1N1NleV85ZV9XRmV3LTZzNGExaTBnYlhRMndrOFFrSU9NLW51VVlkV3I3T1JxbEFYZmZXMTZkNXVvemtmcHlxTVB1a3VQWFhQWXFObUVacmlvS29wMWxXYTFvZkF1YkpZYm04ZlNfLXduaWotbmFhaHZQTFp2MVk?oc=5",
       "firstSeenAt": "2026-12-22T11:32:07.034Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 2
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 3
     },
     {
       "id": "CBMiwAFBVV95cUxNSUw2TjFnQmlKa0MtRC1PRnh4UjJYbEZGQzR3bW1DaGhjOEphaTBVQ2lzaEVac1R5WGNIUVNlMHREc1dqWTRsbVp3eDJ4RFhSTWZxVTM0dDUtOU1jS0NrMnNPcmt6TzBYTWpBclV1Ynl6alVHNHBSNTRHNEhGMkpwZERBQThNZHhXbnBRbjFmcUFpWFNBNnB1Y19tcllVX0Zsd25jV1VkLUxLdGJocDZKTXpYenBITG9fb1RnX1ZCeWI",
@@ -234,112 +274,12 @@
         "Gemini"
       ],
       "blurb": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUw2TjFnQmlKa0MtRC1PRnh4UjJYbEZGQzR3bW1DaGhjOEphaTBVQ2lzaEVac1R5WGNIUVNlMHREc1dqWTRsbVp3eDJ4RFhSTWZxVTM0dDUtOU1jS0NrMnNPcmt6TzBYTWpBclV1Ynl6alVHNHBSNTRHNEhGMk",
-      "score": 83,
+      "score": 81,
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUw2TjFnQmlKa0MtRC1PRnh4UjJYbEZGQzR3bW1DaGhjOEphaTBVQ2lzaEVac1R5WGNIUVNlMHREc1dqWTRsbVp3eDJ4RFhSTWZxVTM0dDUtOU1jS0NrMnNPcmt6TzBYTWpBclV1Ynl6alVHNHBSNTRHNEhGMkpwZERBQThNZHhXbnBRbjFmcUFpWFNBNnB1Y19tcllVX0Zsd25jV1VkLUxLdGJocDZKTXpYenBITG9fb1RnX1ZCeWI?oc=5",
       "firstSeenAt": "2026-12-22T11:32:07.034Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 2
-    },
-    {
-      "id": "CBMiowFBVV95cUxObG9QRy0tTlhKMjRQRFBMWl9DcFN5ZWdlRjlUaXZKWUxEbkN4X2hrRUh6NTNLdjRqU0hkaUxYZERNakR4eWVLWWE3RS1nbUxtZnRQNXRiQndnYXVqZUNXQUhLYzlUNXRWa0V5bF9QZ2Z0cmJsQkcwUS1lcWhaNllQY3JWMmJNaDdZQlRhQ2JEVEVTNmtkbjJQN0lmcmFrUXBqcDNr",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot - GitHub Changelog - The GitHub Blog",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObG9QRy0tTlhKMjRQRFBMWl9DcFN5ZWdlRjlUaXZKWUxEbkN4X2hrRUh6NTNLdjRqU0hkaUxYZERNakR4eWVLWWE3RS1nbUxtZnRQNXRiQndnYXVqZUNXQUhLYzlUNXRWa0V5bF9QZ2Z0cmJsQkcwUS1lcWhaNllQY3JWMmJNaDdZQlRhQ2JEVEVTNmtkbjJQN0lmcmFrUXBqcDNr?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxObG9QRy0tTlhKMjRQRFBMWl9DcFN5ZWdlRjlUaXZKWUxEbkN4X2hrRUh6NTNLdjRqU0hkaUxYZERNakR4eWVLWWE3RS1nbUxtZnRQNXRiQndnYXVqZUNXQUhLYzlUNXRWa0V5bF9QZ2Z0cmJsQkcwUS1lcWhaNllQY3JWMmJNaDdZQlRhQ2JEVEVTNmtkbjJQN0lmcmFrUXBqcDNr?oc=5\" target=\"_blank\">Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot - GitHub Changelog</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The GitHub Blog</font>",
-      "publishedAt": "2026-12-21T22:00:36.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxObG9QRy0tTlhKMjRQRFBMWl9DcFN5ZWdlRjlUaXZKWUxEbkN4X2hrRUh6NTNLdjRqU0hkaUxYZERNakR4eWVLWWE3RS1nbUxtZnRQNXRiQndnYXVqZUNXQUhLYzlUNXRWa0V5bF9QZ2Z0cmJsQkcwUS1lcWhaNl",
-      "score": 83,
-      "sourceMatchScore": 4,
-      "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObG9QRy0tTlhKMjRQRFBMWl9DcFN5ZWdlRjlUaXZKWUxEbkN4X2hrRUh6NTNLdjRqU0hkaUxYZERNakR4eWVLWWE3RS1nbUxtZnRQNXRiQndnYXVqZUNXQUhLYzlUNXRWa0V5bF9QZ2Z0cmJsQkcwUS1lcWhaNllQY3JWMmJNaDdZQlRhQ2JEVEVTNmtkbjJQN0lmcmFrUXBqcDNr?oc=5",
-      "firstSeenAt": "2026-12-22T02:07:37.863Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
       "seenCount": 3
-    },
-    {
-      "id": "CBMioAFBVV95cUxNNGN2YzBvSVRtVmI5TnVqVWVVTER0M3M2ZDh3cjJNcmVYNU53czV0eGFwdlRkTHMzZXRwMW9KdzRBSm5ZVDQyRTRUdzJGNC1Ic1BONm9WUno1cG52aVJCOEluNlMtbTRSLUF4U1FEb1JxRzM0MXplblVhcUt0LTRSUGlJdlFPdEV1ZFRMNFRMamRUWU4zVm5kaUtSUHJzREV1",
-      "title": "Anthropic faces 'deClaude' boycott after admitting it secretly weakened Claude responses — and Elon Musk and Nvidia are firing back - Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNGN2YzBvSVRtVmI5TnVqVWVVTER0M3M2ZDh3cjJNcmVYNU53czV0eGFwdlRkTHMzZXRwMW9KdzRBSm5ZVDQyRTRUdzJGNC1Ic1BONm9WUno1cG52aVJCOEluNlMtbTRSLUF4U1FEb1JxRzM0MXplblVhcUt0LTRSUGlJdlFPdEV1ZFRMNFRMamRUWU4zVm5kaUtSUHJzREV1?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNNGN2YzBvSVRtVmI5TnVqVWVVTER0M3M2ZDh3cjJNcmVYNU53czV0eGFwdlRkTHMzZXRwMW9KdzRBSm5ZVDQyRTRUdzJGNC1Ic1BONm9WUno1cG52aVJCOEluNlMtbTRSLUF4U1FEb1JxRzM0MXplblVhcUt0LTRSUGlJdlFPdEV1ZFRMNFRMamRUWU4zVm5kaUtSUHJzREV1?oc=5\" target=\"_blank\">Anthropic faces 'deClaude' boycott after admitting it secretly weakened Claude responses — and Elon Musk and Nvidia are firing back</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Tech</font>",
-      "publishedAt": "2026-12-21T22:15:16.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNNGN2YzBvSVRtVmI5TnVqVWVVTER0M3M2ZDh3cjJNcmVYNU53czV0eGFwdlRkTHMzZXRwMW9KdzRBSm5ZVDQyRTRUdzJGNC1Ic1BONm9WUno1cG52aVJCOEluNlMtbTRSLUF4U1FEb1JxRzM0MXplblVhcUt0LT",
-      "score": 82,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNGN2YzBvSVRtVmI5TnVqVWVVTER0M3M2ZDh3cjJNcmVYNU53czV0eGFwdlRkTHMzZXRwMW9KdzRBSm5ZVDQyRTRUdzJGNC1Ic1BONm9WUno1cG52aVJCOEluNlMtbTRSLUF4U1FEb1JxRzM0MXplblVhcUt0LTRSUGlJdlFPdEV1ZFRMNFRMamRUWU4zVm5kaUtSUHJzREV1?oc=5",
-      "firstSeenAt": "2026-12-22T02:07:37.863Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 3
-    },
-    {
-      "id": "CBMitAFBVV95cUxOb2RkTDBvb2J2NGVGNlh2b010ZU9wdWtjR3IwMGlNclNSVU16emVNNFA1dXJXX3d2SDRBQlVsejdRSktzaDREVkJWVFpOS0F3SzQzNXBBTXRyX2tWU2FwRzBOanZ5Y3hjWHJIZnlTRW5FSVpoMTgyTnFYeHE1dVg0bzRydnNva1phYmlxR1pWZ1RSWHdCaUs4WDdQQjZsVUFBSU56NzF5QWhxcUZxb1VjTURJaHo",
-      "title": "Anthropic unveils Claude Opus 5.6, Sonnet 5.6 models; announces Claude 3D Builds (ANT) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2RkTDBvb2J2NGVGNlh2b010ZU9wdWtjR3IwMGlNclNSVU16emVNNFA1dXJXX3d2SDRBQlVsejdRSktzaDREVkJWVFpOS0F3SzQzNXBBTXRyX2tWU2FwRzBOanZ5Y3hjWHJIZnlTRW5FSVpoMTgyTnFYeHE1dVg0bzRydnNva1phYmlxR1pWZ1RSWHdCaUs4WDdQQjZsVUFBSU56NzF5QWhxcUZxb1VjTURJaHo?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2RkTDBvb2J2NGVGNlh2b010ZU9wdWtjR3IwMGlNclNSVU16emVNNFA1dXJXX3d2SDRBQlVsejdRSktzaDREVkJWVFpOS0F3SzQzNXBBTXRyX2tWU2FwRzBOanZ5Y3hjWHJIZnlTRW5FSVpoMTgyTnFYeHE1dVg0bzRydnNva1phYmlxR1pWZ1RSWHdCaUs4WDdQQjZsVUFBSU56NzF5QWhxcUZxb1VjTURJaHo?oc=5\" target=\"_blank\">Anthropic unveils Claude Opus 5.6, Sonnet 5.6 models; announces Claude 3D Builds (ANT)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
-      "publishedAt": "2026-12-21T20:02:58.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2RkTDBvb2J2NGVGNlh2b010ZU9wdWtjR3IwMGlNclNSVU16emVNNFA1dXJXX3d2SDRBQlVsejdRSktzaDREVkJWVFpOS0F3SzQzNXBBTXRyX2tWU2FwRzBOanZ5Y3hjWHJIZnlTRW5FSVpoMTgyTnFYeHE1dV",
-      "score": 82,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2RkTDBvb2J2NGVGNlh2b010ZU9wdWtjR3IwMGlNclNSVU16emVNNFA1dXJXX3d2SDRBQlVsejdRSktzaDREVkJWVFpOS0F3SzQzNXBBTXRyX2tWU2FwRzBOanZ5Y3hjWHJIZnlTRW5FSVpoMTgyTnFYeHE1dVg0bzRydnNva1phYmlxR1pWZ1RSWHdCaUs4WDdQQjZsVUFBSU56NzF5QWhxcUZxb1VjTURJaHo?oc=5",
-      "firstSeenAt": "2026-12-22T02:07:37.863Z",
-      "lastSeenAt": "2026-12-22T11:32:07.034Z",
-      "seenCount": 2
-    },
-    {
-      "id": "CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5\" target=\"_blank\">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
-      "publishedAt": "2026-12-21T20:02:35.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5\" target=\"_blank\">Introduc",
-      "score": 82,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
-      "firstSeenAt": "2026-12-22T02:07:37.863Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 3
-    },
-    {
-      "id": "CBMiwgFBVV95cUxQaGhEc2pXTVJIcllwN1V3RGZ5Nzl1LWdzZkx0NmEzM2VaemlhSjZnQkRocUZzdnpKM2oyT21Ga1Q4R0NROVdnOVgxcEQwWUJxbFVUdmNOaWVrbmNmSUt0S2xOQUR1OTdxREQzY1BaWUkxczFtd25ycC0yUFZlcjRLVjA0bk5mcHhZV0NjbDExMzh0MzY2bnVkTENFRS1WNWhkUURHTWVsV1V4Z0piLXNMd2xNZFRmRURsWHhYSHhYb29kdw",
-      "title": "Anthropic Introduces Claude Opus 5.6 & Claude Sonnet 5.6 - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGhEc2pXTVJIcllwN1V3RGZ5Nzl1LWdzZkx0NmEzM2VaemlhSjZnQkRocUZzdnpKM2oyT21Ga1Q4R0NROVdnOVgxcEQwWUJxbFVUdmNOaWVrbmNmSUt0S2xOQUR1OTdxREQzY1BaWUkxczFtd25ycC0yUFZlcjRLVjA0bk5mcHhZV0NjbDExMzh0MzY2bnVkTENFRS1WNWhkUURHTWVsV1V4Z0piLXNMd2xNZFRmRURsWHhYSHhYb29kdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGhEc2pXTVJIcllwN1V3RGZ5Nzl1LWdzZkx0NmEzM2VaemlhSjZnQkRocUZzdnpKM2oyT21Ga1Q4R0NROVdnOVgxcEQwWUJxbFVUdmNOaWVrbmNmSUt0S2xOQUR1OTdxREQzY1BaWUkxczFtd25ycC0yUFZlcjRLVjA0bk5mcHhZV0NjbDExMzh0MzY2bnVkTENFRS1WNWhkUURHTWVsV1V4Z0piLXNMd2xNZFRmRURsWHhYSHhYb29kdw?oc=5\" target=\"_blank\">Anthropic Introduces Claude Opus 5.6 & Claude Sonnet 5.6</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
-      "publishedAt": "2026-12-21T19:30:07.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGhEc2pXTVJIcllwN1V3RGZ5Nzl1LWdzZkx0NmEzM2VaemlhSjZnQkRocUZzdnpKM2oyT21Ga1Q4R0NROVdnOVgxcEQwWUJxbFVUdmNOaWVrbmNmSUt0S2xOQUR1OTdxREQzY1BaWUkxczFtd25ycC0yUFZlcj",
-      "score": 82,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGhEc2pXTVJIcllwN1V3RGZ5Nzl1LWdzZkx0NmEzM2VaemlhSjZnQkRocUZzdnpKM2oyT21Ga1Q4R0NROVdnOVgxcEQwWUJxbFVUdmNOaWVrbmNmSUt0S2xOQUR1OTdxREQzY1BaWUkxczFtd25ycC0yUFZlcjRLVjA0bk5mcHhZV0NjbDExMzh0MzY2bnVkTENFRS1WNWhkUURHTWVsV1V4Z0piLXNMd2xNZFRmRURsWHhYSHhYb29kdw?oc=5",
-      "firstSeenAt": "2026-12-22T02:07:37.863Z",
-      "lastSeenAt": "2026-12-22T11:32:07.034Z",
-      "seenCount": 2
     },
     {
       "id": "CBMiiwFBVV95cUxNR0FFc3dOODNuNXRzTF9GYjBhaGdKUXhMWThPRTFlZEtWS08yMlkyVmNJRVFfOXN4YUYxR29lWGpKVG5vVEFlcWU1SUo0cDFTcDE5dExtWnQtWHo4dGFQdHFCdnJ4bEt4Y3VMTlVXTFdnNTlFR0pIX2JZaWdyREFlMWdtZ2RCdlJtSTBB",
@@ -358,28 +298,248 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR0FFc3dOODNuNXRzTF9GYjBhaGdKUXhMWThPRTFlZEtWS08yMlkyVmNJRVFfOXN4YUYxR29lWGpKVG5vVEFlcWU1SUo0cDFTcDE5dExtWnQtWHo4dGFQdHFCdnJ4bEt4Y3VMTlVXTFdnNTlFR0pIX2JZaWdyREFlMWdtZ2RCdlJtSTBB?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
-      "id": "CBMioAFBVV95cUxOMlV6NjFsdDFPclJULUNYdnd5ZTY2dGdiVDBFUFBCcFpHZUdJNDdzVjJrM0RPN1Uta28wSXBmWEluVzJ3c0RyRVg5aFpBYmtMRHlFdThrV3ZaRVpuU2dXTnhzS3BWRnA3TVZPQnphY0VRaTZQV1pWWWNQWW1HWGl0U2Z4azVFaHhfR1o3MmtWVXhaYmhaLW1LSkJCUUE0WWZY",
-      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived - The Decoder",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlV6NjFsdDFPclJULUNYdnd5ZTY2dGdiVDBFUFBCcFpHZUdJNDdzVjJrM0RPN1Uta28wSXBmWEluVzJ3c0RyRVg5aFpBYmtMRHlFdThrV3ZaRVpuU2dXTnhzS3BWRnA3TVZPQnphY0VRaTZQV1pWWWNQWW1HWGl0U2Z4azVFaHhfR1o3MmtWVXhaYmhaLW1LSkJCUUE0WWZY?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlV6NjFsdDFPclJULUNYdnd5ZTY2dGdiVDBFUFBCcFpHZUdJNDdzVjJrM0RPN1Uta28wSXBmWEluVzJ3c0RyRVg5aFpBYmtMRHlFdThrV3ZaRVpuU2dXTnhzS3BWRnA3TVZPQnphY0VRaTZQV1pWWWNQWW1HWGl0U2Z4azVFaHhfR1o3MmtWVXhaYmhaLW1LSkJCUUE0WWZY?oc=5\" target=\"_blank\">Claude Code creator Boris Cherny says the \"software singularity\" has arrived</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Decoder</font>",
-      "publishedAt": "2026-12-22T09:40:04.000Z",
+      "id": "CBMidkFVX3lxTFBzejI1YllfYTNiU0o4a2N2S3ZoSlg4a3BpWXA1V05hVHYzOWl4M0djTHZwdjVROGlJb1c2VHBXRjZOczdyU2hvVzF2MTRvQldxTE9SdTU4NnhEeVVvRjUzZG1sZnVyNDhwNEFjMl85emNFY2JhM0E",
+      "title": "Anthropic's Claude Publishes Post-Quantum Bitcoin Research; BTC Jumps Past $48,000 - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzejI1YllfYTNiU0o4a2N2S3ZoSlg4a3BpWXA1V05hVHYzOWl4M0djTHZwdjVROGlJb1c2VHBXRjZOczdyU2hvVzF2MTRvQldxTE9SdTU4NnhEeVVvRjUzZG1sZnVyNDhwNEFjMl85emNFY2JhM0E?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBzejI1YllfYTNiU0o4a2N2S3ZoSlg4a3BpWXA1V05hVHYzOWl4M0djTHZwdjVROGlJb1c2VHBXRjZOczdyU2hvVzF2MTRvQldxTE9SdTU4NnhEeVVvRjUzZG1sZnVyNDhwNEFjMl85emNFY2JhM0E?oc=5\" target=\"_blank\">Anthropic's Claude Publishes Post-Quantum Bitcoin Research; BTC Jumps Past $48,000</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+      "publishedAt": "2026-12-22T23:05:00.000Z",
       "sourceName": "Claude and Claude Code",
       "category": "AI Models",
       "tags": [
         "Claude",
         "Claude Code"
       ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlV6NjFsdDFPclJULUNYdnd5ZTY2dGdiVDBFUFBCcFpHZUdJNDdzVjJrM0RPN1Uta28wSXBmWEluVzJ3c0RyRVg5aFpBYmtMRHlFdThrV3ZaRVpuU2dXTnhzS3BWRnA3TVZPQnphY0VRaTZQV1pWWWNQWW1HWG",
-      "score": 77,
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBzejI1YllfYTNiU0o4a2N2S3ZoSlg4a3BpWXA1V05hVHYzOWl4M0djTHZwdjVROGlJb1c2VHBXRjZOczdyU2hvVzF2MTRvQldxTE9SdTU4NnhEeVVvRjUzZG1sZnVyNDhwNEFjMl85emNFY2JhM0E?oc=5\" targ",
+      "score": 76,
       "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlV6NjFsdDFPclJULUNYdnd5ZTY2dGdiVDBFUFBCcFpHZUdJNDdzVjJrM0RPN1Uta28wSXBmWEluVzJ3c0RyRVg5aFpBYmtMRHlFdThrV3ZaRVpuU2dXTnhzS3BWRnA3TVZPQnphY0VRaTZQV1pWWWNQWW1HWGl0U2Z4azVFaHhfR1o3MmtWVXhaYmhaLW1LSkJCUUE0WWZY?oc=5",
-      "firstSeenAt": "2026-12-22T11:32:07.034Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 2
+      "key": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzejI1YllfYTNiU0o4a2N2S3ZoSlg4a3BpWXA1V05hVHYzOWl4M0djTHZwdjVROGlJb1c2VHBXRjZOczdyU2hvVzF2MTRvQldxTE9SdTU4NnhEeVVvRjUzZG1sZnVyNDhwNEFjMl85emNFY2JhM0E?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMiqAFBVV95cUxQRXI2VmFDXzJqODNYVHVQb1FkeFZKX2FkeXBycnVrQ0tJNDV5U0k0ZDN5SG5PWllJU0NqVWNadUZud0FoWmVDNXFfMF85eWxEWjRUN2d4V1RQQ011cnhvalV0anluWlF1ZlFSQW95OHhfOU0teGNHbXVxM1lmMFQ4TUl4LTVBYXJvNkptbmV1T09LOW1ZMHY4ZVRoMjFQODRheVdWdUQ2dlM",
+      "title": "Bitcoin jumps about 6% after Anthropic posts Claude's post-quantum crypto notes - Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXI2VmFDXzJqODNYVHVQb1FkeFZKX2FkeXBycnVrQ0tJNDV5U0k0ZDN5SG5PWllJU0NqVWNadUZud0FoWmVDNXFfMF85eWxEWjRUN2d4V1RQQ011cnhvalV0anluWlF1ZlFSQW95OHhfOU0teGNHbXVxM1lmMFQ4TUl4LTVBYXJvNkptbmV1T09LOW1ZMHY4ZVRoMjFQODRheVdWdUQ2dlM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXI2VmFDXzJqODNYVHVQb1FkeFZKX2FkeXBycnVrQ0tJNDV5U0k0ZDN5SG5PWllJU0NqVWNadUZud0FoWmVDNXFfMF85eWxEWjRUN2d4V1RQQ011cnhvalV0anluWlF1ZlFSQW95OHhfOU0teGNHbXVxM1lmMFQ4TUl4LTVBYXJvNkptbmV1T09LOW1ZMHY4ZVRoMjFQODRheVdWdUQ2dlM?oc=5\" target=\"_blank\">Bitcoin jumps about 6% after Anthropic posts Claude's post-quantum crypto notes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Startup Fortune</font>",
+      "publishedAt": "2026-12-22T22:58:54.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXI2VmFDXzJqODNYVHVQb1FkeFZKX2FkeXBycnVrQ0tJNDV5U0k0ZDN5SG5PWllJU0NqVWNadUZud0FoWmVDNXFfMF85eWxEWjRUN2d4V1RQQ011cnhvalV0anluWlF1ZlFSQW95OHhfOU0teGNHbXVxM1lmMF",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXI2VmFDXzJqODNYVHVQb1FkeFZKX2FkeXBycnVrQ0tJNDV5U0k0ZDN5SG5PWllJU0NqVWNadUZud0FoWmVDNXFfMF85eWxEWjRUN2d4V1RQQ011cnhvalV0anluWlF1ZlFSQW95OHhfOU0teGNHbXVxM1lmMFQ4TUl4LTVBYXJvNkptbmV1T09LOW1ZMHY4ZVRoMjFQODRheVdWdUQ2dlM?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMinwFBVV95cUxNS0Z4QTVEaTZ2bmZPYUhTU1FDY1QwTU5qRlc5OWpYWER6a19IOFlkaFNkbTY4S2p0RVExQWx2OWdVNHktM2RmVENlTVdOSnZYaV9Hb2NjRWhOMFNtZ3hJUjI4c0NtMHMwTWNpT0hHR0FzUmdhNlNtM0NSZXBtQl92M0lJMVF3b3pFUklqTVhIY3M1cjhTVzFKSGdmb0Y0V0U",
+      "title": "Why Silicon Valley heavyweights are revolting against Anthropic and dumping Claude: ‘You can’t trust Dario Amodei or his company’ - Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0Z4QTVEaTZ2bmZPYUhTU1FDY1QwTU5qRlc5OWpYWER6a19IOFlkaFNkbTY4S2p0RVExQWx2OWdVNHktM2RmVENlTVdOSnZYaV9Hb2NjRWhOMFNtZ3hJUjI4c0NtMHMwTWNpT0hHR0FzUmdhNlNtM0NSZXBtQl92M0lJMVF3b3pFUklqTVhIY3M1cjhTVzFKSGdmb0Y0V0U?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0Z4QTVEaTZ2bmZPYUhTU1FDY1QwTU5qRlc5OWpYWER6a19IOFlkaFNkbTY4S2p0RVExQWx2OWdVNHktM2RmVENlTVdOSnZYaV9Hb2NjRWhOMFNtZ3hJUjI4c0NtMHMwTWNpT0hHR0FzUmdhNlNtM0NSZXBtQl92M0lJMVF3b3pFUklqTVhIY3M1cjhTVzFKSGdmb0Y0V0U?oc=5\" target=\"_blank\">Why Silicon Valley heavyweights are revolting against Anthropic and dumping Claude: ‘You can’t trust Dario Amodei or his company’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Tech</font>",
+      "publishedAt": "2026-12-22T22:52:33.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0Z4QTVEaTZ2bmZPYUhTU1FDY1QwTU5qRlc5OWpYWER6a19IOFlkaFNkbTY4S2p0RVExQWx2OWdVNHktM2RmVENlTVdOSnZYaV9Hb2NjRWhOMFNtZ3hJUjI4c0NtMHMwTWNpT0hHR0FzUmdhNlNtM0NSZXBtQl",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0Z4QTVEaTZ2bmZPYUhTU1FDY1QwTU5qRlc5OWpYWER6a19IOFlkaFNkbTY4S2p0RVExQWx2OWdVNHktM2RmVENlTVdOSnZYaV9Hb2NjRWhOMFNtZ3hJUjI4c0NtMHMwTWNpT0hHR0FzUmdhNlNtM0NSZXBtQl92M0lJMVF3b3pFUklqTVhIY3M1cjhTVzFKSGdmb0Y0V0U?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3",
+      "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research - Bitcoin News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5\" target=\"_blank\">Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bitcoin News</font>",
+      "publishedAt": "2026-12-22T22:40:03.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNj",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMitAFBVV95cUxNajM4TUZyYktfam9CTERrOU0wcDVfbDF4OTFSeTdUb2hycG9RZFZLZ2dPcGI0c1JXOFRubnlIanJmSUtDWHJyLXF5M0hFVTVRazFvellhSDRKeHQ4eHY2VDM2XzdOa3Z4Nk9QdkdFcld3UVdDa0VNNGs5alVsY0cwaEsySmtuS1VuNWo1THlJcEhKa3ZPb2JyWlFNUnF2RlB2TU1hVVhmRWNFaTBjdmJJbUdPdjPSAboBQVVfeXFMT0VZaEIxZWdQb3pSd2ExU0lCbFJhSVBZRnoxOVVrYjdYaGJ5VnZYeXNtOTJhUll6bVlpS2t5Z1RnRlFVSFlBbWo0Q2lxQ3lNdWFtTTBNcWRYbVMyc3VNMHRSTGE0Yi04VEQydWMwMDBvcXhkVjlSN2xDbnlEaDVGdGpQRktGTDNMS2NGNGFkQk96anNRcHlKRzZENVRtdGxiaWs5b3R5N0ZtRHAzRjVXLV93c2l3aDFPQTVR",
+      "title": "Harvard Researcher Demolishes Anthropic’s Claude Conjecture #163 Over Basic Cell Biology Flaws - Wccftech",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajM4TUZyYktfam9CTERrOU0wcDVfbDF4OTFSeTdUb2hycG9RZFZLZ2dPcGI0c1JXOFRubnlIanJmSUtDWHJyLXF5M0hFVTVRazFvellhSDRKeHQ4eHY2VDM2XzdOa3Z4Nk9QdkdFcld3UVdDa0VNNGs5alVsY0cwaEsySmtuS1VuNWo1THlJcEhKa3ZPb2JyWlFNUnF2RlB2TU1hVVhmRWNFaTBjdmJJbUdPdjPSAboBQVVfeXFMT0VZaEIxZWdQb3pSd2ExU0lCbFJhSVBZRnoxOVVrYjdYaGJ5VnZYeXNtOTJhUll6bVlpS2t5Z1RnRlFVSFlBbWo0Q2lxQ3lNdWFtTTBNcWRYbVMyc3VNMHRSTGE0Yi04VEQydWMwMDBvcXhkVjlSN2xDbnlEaDVGdGpQRktGTDNMS2NGNGFkQk96anNRcHlKRzZENVRtdGxiaWs5b3R5N0ZtRHAzRjVXLV93c2l3aDFPQTVR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNajM4TUZyYktfam9CTERrOU0wcDVfbDF4OTFSeTdUb2hycG9RZFZLZ2dPcGI0c1JXOFRubnlIanJmSUtDWHJyLXF5M0hFVTVRazFvellhSDRKeHQ4eHY2VDM2XzdOa3Z4Nk9QdkdFcld3UVdDa0VNNGs5alVsY0cwaEsySmtuS1VuNWo1THlJcEhKa3ZPb2JyWlFNUnF2RlB2TU1hVVhmRWNFaTBjdmJJbUdPdjPSAboBQVVfeXFMT0VZaEIxZWdQb3pSd2ExU0lCbFJhSVBZRnoxOVVrYjdYaGJ5VnZYeXNtOTJhUll6bVlpS2t5Z1RnRlFVSFlBbWo0Q2lxQ3lNdWFtTTBNcWRYbVMyc3VNMHRSTGE0Yi04VEQydWMwMDBvcXhkVjlSN2xDbnlEaDVGdGpQRktGTDNMS2NGNGFkQk96anNRcHlKRzZENVRtdGxiaWs5b3R5N0ZtRHAzRjVXLV93c2l3aDFPQTVR?oc=5\" target=\"_blank\">Harvard Researcher Demolishes Anthropic’s Claude Conjecture #163 Over Basic Cell Biology Flaws</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wccftech</font>",
+      "publishedAt": "2026-12-22T22:23:07.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNajM4TUZyYktfam9CTERrOU0wcDVfbDF4OTFSeTdUb2hycG9RZFZLZ2dPcGI0c1JXOFRubnlIanJmSUtDWHJyLXF5M0hFVTVRazFvellhSDRKeHQ4eHY2VDM2XzdOa3Z4Nk9QdkdFcld3UVdDa0VNNGs5alVsY0",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajM4TUZyYktfam9CTERrOU0wcDVfbDF4OTFSeTdUb2hycG9RZFZLZ2dPcGI0c1JXOFRubnlIanJmSUtDWHJyLXF5M0hFVTVRazFvellhSDRKeHQ4eHY2VDM2XzdOa3Z4Nk9QdkdFcld3UVdDa0VNNGs5alVsY0cwaEsySmtuS1VuNWo1THlJcEhKa3ZPb2JyWlFNUnF2RlB2TU1hVVhmRWNFaTBjdmJJbUdPdjPSAboBQVVfeXFMT0VZaEIxZWdQb3pSd2ExU0lCbFJhSVBZRnoxOVVrYjdYaGJ5VnZYeXNtOTJhUll6bVlpS2t5Z1RnRlFVSFlBbWo0Q2lxQ3lNdWFtTTBNcWRYbVMyc3VNMHRSTGE0Yi04VEQydWMwMDBvcXhkVjlSN2xDbnlEaDVGdGpQRktGTDNMS2NGNGFkQk96anNRcHlKRzZENVRtdGxiaWs5b3R5N0ZtRHAzRjVXLV93c2l3aDFPQTVR?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMizgFBVV95cUxPNVRXem1KdFp1bkNBeXlFRWVtMDBvMjJkWFVPOExHeVlCM0RqZTZ1TTdKV1ZENjZ1S25CVmdWNVRIdmFWS2VmOUtVdHMyTWZlbktaTFBoYXpQQzY1dHJKRWphWHo4VTUySy1jd29BaDk0UUY1TnBULTk1M3RQdlR2Z0pNTjBnS0UweTBpcUp0UUM1ZkVYMHJ2NWNITVI5LTUtelRlYmhWYXo4MEM2eWVLaHRSZE1BOGNldEx0Zy1FLTlfOWt4dDFtZGtjQU1jdw",
+      "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs and bills you when it fails - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNVRXem1KdFp1bkNBeXlFRWVtMDBvMjJkWFVPOExHeVlCM0RqZTZ1TTdKV1ZENjZ1S25CVmdWNVRIdmFWS2VmOUtVdHMyTWZlbktaTFBoYXpQQzY1dHJKRWphWHo4VTUySy1jd29BaDk0UUY1TnBULTk1M3RQdlR2Z0pNTjBnS0UweTBpcUp0UUM1ZkVYMHJ2NWNITVI5LTUtelRlYmhWYXo4MEM2eWVLaHRSZE1BOGNldEx0Zy1FLTlfOWt4dDFtZGtjQU1jdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPNVRXem1KdFp1bkNBeXlFRWVtMDBvMjJkWFVPOExHeVlCM0RqZTZ1TTdKV1ZENjZ1S25CVmdWNVRIdmFWS2VmOUtVdHMyTWZlbktaTFBoYXpQQzY1dHJKRWphWHo4VTUySy1jd29BaDk0UUY1TnBULTk1M3RQdlR2Z0pNTjBnS0UweTBpcUp0UUM1ZkVYMHJ2NWNITVI5LTUtelRlYmhWYXo4MEM2eWVLaHRSZE1BOGNldEx0Zy1FLTlfOWt4dDFtZGtjQU1jdw?oc=5\" target=\"_blank\">Anthropic announced Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Notebookcheck</font>",
+      "publishedAt": "2026-12-22T22:17:00.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPNVRXem1KdFp1bkNBeXlFRWVtMDBvMjJkWFVPOExHeVlCM0RqZTZ1TTdKV1ZENjZ1S25CVmdWNVRIdmFWS2VmOUtVdHMyTWZlbktaTFBoYXpQQzY1dHJKRWphWHo4VTUySy1jd29BaDk0UUY1TnBULTk1M3RQdl",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNVRXem1KdFp1bkNBeXlFRWVtMDBvMjJkWFVPOExHeVlCM0RqZTZ1TTdKV1ZENjZ1S25CVmdWNVRIdmFWS2VmOUtVdHMyTWZlbktaTFBoYXpQQzY1dHJKRWphWHo4VTUySy1jd29BaDk0UUY1TnBULTk1M3RQdlR2Z0pNTjBnS0UweTBpcUp0UUM1ZkVYMHJ2NWNITVI5LTUtelRlYmhWYXo4MEM2eWVLaHRSZE1BOGNldEx0Zy1FLTlfOWt4dDFtZGtjQU1jdw?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMidEFVX3lxTE1neHZMT0E1d1NIQWZNNmwyVTBjME9fM2V5QXlVUXJKRkRhVkdXa2p1Z0J3RnN2a3ZYMDlROGZiajRFOXZqU2tUa1pfZVE2b2tITUNsMkYxelpVd0U5TkVidUR5VXBBckE5WV96c29tbGpKZUg4",
+      "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses - Bitcoin Magazine",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neHZMT0E1d1NIQWZNNmwyVTBjME9fM2V5QXlVUXJKRkRhVkdXa2p1Z0J3RnN2a3ZYMDlROGZiajRFOXZqU2tUa1pfZVE2b2tITUNsMkYxelpVd0U5TkVidUR5VXBBckE5WV96c29tbGpKZUg4?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1neHZMT0E1d1NIQWZNNmwyVTBjME9fM2V5QXlVUXJKRkRhVkdXa2p1Z0J3RnN2a3ZYMDlROGZiajRFOXZqU2tUa1pfZVE2b2tITUNsMkYxelpVd0U5TkVidUR5VXBBckE5WV96c29tbGpKZUg4?oc=5\" target=\"_blank\">Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bitcoin Magazine</font>",
+      "publishedAt": "2026-12-22T22:11:15.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1neHZMT0E1d1NIQWZNNmwyVTBjME9fM2V5QXlVUXJKRkRhVkdXa2p1Z0J3RnN2a3ZYMDlROGZiajRFOXZqU2tUa1pfZVE2b2tITUNsMkYxelpVd0U5TkVidUR5VXBBckE5WV96c29tbGpKZUg4?oc=5\" target=",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neHZMT0E1d1NIQWZNNmwyVTBjME9fM2V5QXlVUXJKRkRhVkdXa2p1Z0J3RnN2a3ZYMDlROGZiajRFOXZqU2tUa1pfZVE2b2tITUNsMkYxelpVd0U5TkVidUR5VXBBckE5WV96c29tbGpKZUg4?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw",
+      "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5\" target=\"_blank\">Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CoinDesk</font>",
+      "publishedAt": "2026-12-22T22:04:29.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdU",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMingFBVV95cUxOV3dfU08xMTF2UF9aSVNlczNTU3pobGJhWlA0X3h5VmpucjlKbXdEMXdVSTZuQmQzdEh3ajRkSERoTEx2bmdiMDBLeDRSY0VYYS1JTjh2OFdXUS13MjNwM3pqdHJVM25pOXlqZllWazVOd2pMQXUtMU5RNXYtSXJ6NHFGYk9SR3VGczd3amltd2huUmx4M3FRVFpfdlNBZw",
+      "title": "Anthropic Posts Claude's Research on Quantum-Proofing Bitcoin and Zcash - Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3dfU08xMTF2UF9aSVNlczNTU3pobGJhWlA0X3h5VmpucjlKbXdEMXdVSTZuQmQzdEh3ajRkSERoTEx2bmdiMDBLeDRSY0VYYS1JTjh2OFdXUS13MjNwM3pqdHJVM25pOXlqZllWazVOd2pMQXUtMU5RNXYtSXJ6NHFGYk9SR3VGczd3amltd2huUmx4M3FRVFpfdlNBZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOV3dfU08xMTF2UF9aSVNlczNTU3pobGJhWlA0X3h5VmpucjlKbXdEMXdVSTZuQmQzdEh3ajRkSERoTEx2bmdiMDBLeDRSY0VYYS1JTjh2OFdXUS13MjNwM3pqdHJVM25pOXlqZllWazVOd2pMQXUtMU5RNXYtSXJ6NHFGYk9SR3VGczd3amltd2huUmx4M3FRVFpfdlNBZw?oc=5\" target=\"_blank\">Anthropic Posts Claude's Research on Quantum-Proofing Bitcoin and Zcash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Tech</font>",
+      "publishedAt": "2026-12-22T21:19:30.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOV3dfU08xMTF2UF9aSVNlczNTU3pobGJhWlA0X3h5VmpucjlKbXdEMXdVSTZuQmQzdEh3ajRkSERoTEx2bmdiMDBLeDRSY0VYYS1JTjh2OFdXUS13MjNwM3pqdHJVM25pOXlqZllWazVOd2pMQXUtMU5RNXYtSX",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3dfU08xMTF2UF9aSVNlczNTU3pobGJhWlA0X3h5VmpucjlKbXdEMXdVSTZuQmQzdEh3ajRkSERoTEx2bmdiMDBLeDRSY0VYYS1JTjh2OFdXUS13MjNwM3pqdHJVM25pOXlqZllWazVOd2pMQXUtMU5RNXYtSXJ6NHFGYk9SR3VGczd3amltd2huUmx4M3FRVFpfdlNBZw?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMidEFVX3lxTE1FejJwc0swU3FNTml5U3hiaXlKcmJIT05mMXpDR2h2RlhyQlVKU1h4QVBtQ3plWHgtVFpSV2c0NHhIMGdqTlNqemVEUEhxQ2tNMUNBNkRDSWtLMlhFMWF6a0hIVlNDWENsY1NXM0FXM1h4dEJP",
+      "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade - Bitcoin Magazine",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FejJwc0swU3FNTml5U3hiaXlKcmJIT05mMXpDR2h2RlhyQlVKU1h4QVBtQ3plWHgtVFpSV2c0NHhIMGdqTlNqemVEUEhxQ2tNMUNBNkRDSWtLMlhFMWF6a0hIVlNDWENsY1NXM0FXM1h4dEJP?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1FejJwc0swU3FNTml5U3hiaXlKcmJIT05mMXpDR2h2RlhyQlVKU1h4QVBtQ3plWHgtVFpSV2c0NHhIMGdqTlNqemVEUEhxQ2tNMUNBNkRDSWtLMlhFMWF6a0hIVlNDWENsY1NXM0FXM1h4dEJP?oc=5\" target=\"_blank\">Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bitcoin Magazine</font>",
+      "publishedAt": "2026-12-22T21:07:24.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1FejJwc0swU3FNTml5U3hiaXlKcmJIT05mMXpDR2h2RlhyQlVKU1h4QVBtQ3plWHgtVFpSV2c0NHhIMGdqTlNqemVEUEhxQ2tNMUNBNkRDSWtLMlhFMWF6a0hIVlNDWENsY1NXM0FXM1h4dEJP?oc=5\" target=",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FejJwc0swU3FNTml5U3hiaXlKcmJIT05mMXpDR2h2RlhyQlVKU1h4QVBtQ3plWHgtVFpSV2c0NHhIMGdqTlNqemVEUEhxQ2tNMUNBNkRDSWtLMlhFMWF6a0hIVlNDWENsY1NXM0FXM1h4dEJP?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMimwFBVV95cUxQWHFGcnlSMDdxVFNCSlc4eTdSQ0NmZUliSlJiRVd6dGU1QUZpOWxieXRjd2xSYWlyaFRMbUVmU3ZRd3o0Sm9kZ1JXS3p5WXdyYjJrdUM5cG95S3BHeEM1NnBIb2NkOURIb3FmQ1NuNVJIalJaUUFGMkdMQWlRQ0NVRjVaWjNOblVYQ1FyZXQ3QWZsQk10OUpSSjNZUQ",
+      "title": "Anthropic publishes Claude’s notes on Bitcoin’s security - TheStreet",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWHFGcnlSMDdxVFNCSlc4eTdSQ0NmZUliSlJiRVd6dGU1QUZpOWxieXRjd2xSYWlyaFRMbUVmU3ZRd3o0Sm9kZ1JXS3p5WXdyYjJrdUM5cG95S3BHeEM1NnBIb2NkOURIb3FmQ1NuNVJIalJaUUFGMkdMQWlRQ0NVRjVaWjNOblVYQ1FyZXQ3QWZsQk10OUpSSjNZUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQWHFGcnlSMDdxVFNCSlc4eTdSQ0NmZUliSlJiRVd6dGU1QUZpOWxieXRjd2xSYWlyaFRMbUVmU3ZRd3o0Sm9kZ1JXS3p5WXdyYjJrdUM5cG95S3BHeEM1NnBIb2NkOURIb3FmQ1NuNVJIalJaUUFGMkdMQWlRQ0NVRjVaWjNOblVYQ1FyZXQ3QWZsQk10OUpSSjNZUQ?oc=5\" target=\"_blank\">Anthropic publishes Claude’s notes on Bitcoin’s security</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TheStreet</font>",
+      "publishedAt": "2026-12-22T20:43:54.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQWHFGcnlSMDdxVFNCSlc4eTdSQ0NmZUliSlJiRVd6dGU1QUZpOWxieXRjd2xSYWlyaFRMbUVmU3ZRd3o0Sm9kZ1JXS3p5WXdyYjJrdUM5cG95S3BHeEM1NnBIb2NkOURIb3FmQ1NuNVJIalJaUUFGMkdMQWlRQ0",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWHFGcnlSMDdxVFNCSlc4eTdSQ0NmZUliSlJiRVd6dGU1QUZpOWxieXRjd2xSYWlyaFRMbUVmU3ZRd3o0Sm9kZ1JXS3p5WXdyYjJrdUM5cG95S3BHeEM1NnBIb2NkOURIb3FmQ1NuNVJIalJaUUFGMkdMQWlRQ0NVRjVaWjNOblVYQ1FyZXQ3QWZsQk10OUpSSjNZUQ?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
+    },
+    {
+      "id": "CBMi8gFBVV95cUxOYVhQcnl4SUZyZ1FHU1FjUmprSzFneDNsQnNhQ2tPUnF2QkxwRXJpc3ZDRjFUNEp0TmFKdlR0TXAtYXY4RXo3b20tZ3AyVVdfZDJXdEtoOGw4QlpaR2lmbWQ1NjZWT0c3UlRDNmJZNHZqclVXQzlSa2ZxWGJBekRPNDZxbmZieVJMNDhFZEJXR29yYkxIRHI2QzU1Uzh2MU5ZbmdvSFFRdlJkSVBlOFpzSE56c2VzQmNpc21NYmJsX0VUV2ZkeVpYTlBMSEowVW1EczJTTUpMZXVlcTlFNlpOWmFaSEpJX0JjV1lLb1A1UkhnUQ",
+      "title": "Would You Give Anthropic’s Claude Duet Your Credit Card To Do Your Christmas Shopping? Wall Street Is Bet - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYVhQcnl4SUZyZ1FHU1FjUmprSzFneDNsQnNhQ2tPUnF2QkxwRXJpc3ZDRjFUNEp0TmFKdlR0TXAtYXY4RXo3b20tZ3AyVVdfZDJXdEtoOGw4QlpaR2lmbWQ1NjZWT0c3UlRDNmJZNHZqclVXQzlSa2ZxWGJBekRPNDZxbmZieVJMNDhFZEJXR29yYkxIRHI2QzU1Uzh2MU5ZbmdvSFFRdlJkSVBlOFpzSE56c2VzQmNpc21NYmJsX0VUV2ZkeVpYTlBMSEowVW1EczJTTUpMZXVlcTlFNlpOWmFaSEpJX0JjV1lLb1A1UkhnUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYVhQcnl4SUZyZ1FHU1FjUmprSzFneDNsQnNhQ2tPUnF2QkxwRXJpc3ZDRjFUNEp0TmFKdlR0TXAtYXY4RXo3b20tZ3AyVVdfZDJXdEtoOGw4QlpaR2lmbWQ1NjZWT0c3UlRDNmJZNHZqclVXQzlSa2ZxWGJBekRPNDZxbmZieVJMNDhFZEJXR29yYkxIRHI2QzU1Uzh2MU5ZbmdvSFFRdlJkSVBlOFpzSE56c2VzQmNpc21NYmJsX0VUV2ZkeVpYTlBMSEowVW1EczJTTUpMZXVlcTlFNlpOWmFaSEpJX0JjV1lLb1A1UkhnUQ?oc=5\" target=\"_blank\">Would You Give Anthropic’s Claude Duet Your Credit Card To Do Your Christmas Shopping? Wall Street Is Bet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Benzinga</font>",
+      "publishedAt": "2026-12-22T19:17:51.000Z",
+      "sourceName": "Claude and Claude Code",
+      "category": "AI Models",
+      "tags": [
+        "Claude",
+        "Claude Code"
+      ],
+      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYVhQcnl4SUZyZ1FHU1FjUmprSzFneDNsQnNhQ2tPUnF2QkxwRXJpc3ZDRjFUNEp0TmFKdlR0TXAtYXY4RXo3b20tZ3AyVVdfZDJXdEtoOGw4QlpaR2lmbWQ1NjZWT0c3UlRDNmJZNHZqclVXQzlSa2ZxWGJBek",
+      "score": 76,
+      "sourceMatchScore": 8,
+      "key": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYVhQcnl4SUZyZ1FHU1FjUmprSzFneDNsQnNhQ2tPUnF2QkxwRXJpc3ZDRjFUNEp0TmFKdlR0TXAtYXY4RXo3b20tZ3AyVVdfZDJXdEtoOGw4QlpaR2lmbWQ1NjZWT0c3UlRDNmJZNHZqclVXQzlSa2ZxWGJBekRPNDZxbmZieVJMNDhFZEJXR29yYkxIRHI2QzU1Uzh2MU5ZbmdvSFFRdlJkSVBlOFpzSE56c2VzQmNpc21NYmJsX0VUV2ZkeVpYTlBMSEowVW1EczJTTUpMZXVlcTlFNlpOWmFaSEpJX0JjV1lLb1A1UkhnUQ?oc=5",
+      "firstSeenAt": "2026-12-23T00:27:05.941Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 1
     },
     {
       "id": "CBMilgFBVV95cUxOWUN2d0VWaG1kaHJwX0dMeFlPM3p5bTJvNTVoRDQxbzJPSjNsMklvZ2ptQktkYXo5dkxSU010dTZPSEppd3BkMUgyMWxVajI1MGx3eElyLVRQWTdZT2Z0ek5nclhlUjRXTWdRRWtOdGZ4MDdrV0lFa0VnUGhCWG1wbHBjVXVjTGppYUtFTldiODM0WkNpaGfSAZsBQVVfeXFMTVFZcEVBUWZ5MXVQZVJSUTRNbTBDc0VueW5ILUMzUXZCUnVnVDFHZG1iN2kteDgySWZoM2hKS0JTd2VGSWgwY19EbVJEZmhTU3QwUkhhdGU5NjktTHNaRlRIWnRTcjhJaVlTbF93Q1FxLVJEeTJ6QTh0ZXRXRGk3QjRlZHI4OU5nUm1RRS1PY0NHaTdsOHNZdGc4SWc",
@@ -398,8 +558,8 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUN2d0VWaG1kaHJwX0dMeFlPM3p5bTJvNTVoRDQxbzJPSjNsMklvZ2ptQktkYXo5dkxSU010dTZPSEppd3BkMUgyMWxVajI1MGx3eElyLVRQWTdZT2Z0ek5nclhlUjRXTWdRRWtOdGZ4MDdrV0lFa0VnUGhCWG1wbHBjVXVjTGppYUtFTldiODM0WkNpaGfSAZsBQVVfeXFMTVFZcEVBUWZ5MXVQZVJSUTRNbTBDc0VueW5ILUMzUXZCUnVnVDFHZG1iN2kteDgySWZoM2hKS0JTd2VGSWgwY19EbVJEZmhTU3QwUkhhdGU5NjktTHNaRlRIWnRTcjhJaVlTbF93Q1FxLVJEeTJ6QTh0ZXRXRGk3QjRlZHI4OU5nUm1RRS1PY0NHaTdsOHNZdGc4SWc?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
       "id": "CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc",
@@ -418,14 +578,14 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
       "id": "CBMirgFBVV95cUxOcmZ3LWpYcVlrenFMWEVIR0JORTFNLS1lRXdqdGx5VmNQR0xmVk5QNGliTVMyOE5VMldBajBaVUVHTWQyazRRcC0zbURZdTVZZXdKU0J1ME5GSE15VkItVmwtRnBjU2RJbHA0dWp6MnUxb0xhQTFTRGppQ21telZvQVp4aHp5MVpxbHEzVG4zNFBVU1pualJxWURVV0hIQTdSN3JRZVdXZF9YNHFxbXc",
-      "title": "Anthropic Bars Claude From Unauthorized Whistleblowing, Says Its Judgment Isn't Ready Yet - ExtremeTech",
+      "title": "Anthropic Doesn't Think Claude's Judgment Is Good Enough for Whistleblowing...Yet - ExtremeTech",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmZ3LWpYcVlrenFMWEVIR0JORTFNLS1lRXdqdGx5VmNQR0xmVk5QNGliTVMyOE5VMldBajBaVUVHTWQyazRRcC0zbURZdTVZZXdKU0J1ME5GSE15VkItVmwtRnBjU2RJbHA0dWp6MnUxb0xhQTFTRGppQ21telZvQVp4aHp5MVpxbHEzVG4zNFBVU1pualJxWURVV0hIQTdSN3JRZVdXZF9YNHFxbXc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmZ3LWpYcVlrenFMWEVIR0JORTFNLS1lRXdqdGx5VmNQR0xmVk5QNGliTVMyOE5VMldBajBaVUVHTWQyazRRcC0zbURZdTVZZXdKU0J1ME5GSE15VkItVmwtRnBjU2RJbHA0dWp6MnUxb0xhQTFTRGppQ21telZvQVp4aHp5MVpxbHEzVG4zNFBVU1pualJxWURVV0hIQTdSN3JRZVdXZF9YNHFxbXc?oc=5\" target=\"_blank\">Anthropic Bars Claude From Unauthorized Whistleblowing, Says Its Judgment Isn't Ready Yet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ExtremeTech</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmZ3LWpYcVlrenFMWEVIR0JORTFNLS1lRXdqdGx5VmNQR0xmVk5QNGliTVMyOE5VMldBajBaVUVHTWQyazRRcC0zbURZdTVZZXdKU0J1ME5GSE15VkItVmwtRnBjU2RJbHA0dWp6MnUxb0xhQTFTRGppQ21telZvQVp4aHp5MVpxbHEzVG4zNFBVU1pualJxWURVV0hIQTdSN3JRZVdXZF9YNHFxbXc?oc=5\" target=\"_blank\">Anthropic Doesn't Think Claude's Judgment Is Good Enough for Whistleblowing...Yet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ExtremeTech</font>",
       "publishedAt": "2026-12-22T17:15:04.000Z",
       "sourceName": "Claude and Claude Code",
       "category": "AI Models",
@@ -438,8 +598,8 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmZ3LWpYcVlrenFMWEVIR0JORTFNLS1lRXdqdGx5VmNQR0xmVk5QNGliTVMyOE5VMldBajBaVUVHTWQyazRRcC0zbURZdTVZZXdKU0J1ME5GSE15VkItVmwtRnBjU2RJbHA0dWp6MnUxb0xhQTFTRGppQ21telZvQVp4aHp5MVpxbHEzVG4zNFBVU1pualJxWURVV0hIQTdSN3JRZVdXZF9YNHFxbXc?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
       "id": "CBMigwFBVV95cUxOSk1lalNDMDhRcDVDcjFhTHVNc250WWlEc0lMX1NzWVZnMVhXOTNBVUl5STI4LVM2enpsOVZRS0thTG16RUlaOG5WVXgtOHV2Nk4yc2h4Z2loSDNpR1NmVV9menUxd21sUWY0U25aRXlqR29FMUlZc0pwMmU0NW4wb0IwUQ",
@@ -458,8 +618,8 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSk1lalNDMDhRcDVDcjFhTHVNc250WWlEc0lMX1NzWVZnMVhXOTNBVUl5STI4LVM2enpsOVZRS0thTG16RUlaOG5WVXgtOHV2Nk4yc2h4Z2loSDNpR1NmVV9menUxd21sUWY0U25aRXlqR29FMUlZc0pwMmU0NW4wb0IwUQ?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
       "id": "CBMia0FVX3lxTE1vQTItNndNcUEwOHVCWTZwU1ltaXdiOEFzT3EyM21TdENYdGNwcUlMRjRlWnliNldkSnRwSHRsQWt4aHB0QTJpUTBOY0NnMnFHT2ozaDQ5cmpGdVlYX3dBUlRCTTdqWjJFb2dz",
@@ -478,8 +638,8 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vQTItNndNcUEwOHVCWTZwU1ltaXdiOEFzT3EyM21TdENYdGNwcUlMRjRlWnliNldkSnRwSHRsQWt4aHB0QTJpUTBOY0NnMnFHT2ozaDQ5cmpGdVlYX3dBUlRCTTdqWjJFb2dz?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
       "id": "CBMiiAFBVV95cUxQdm8wRVhldHFTaUxHOTNrX0JBYm80WXpvTUlwRmF5aUI4cXE0UTBmaGFNd3l6eUJ6SU5rM3R1ZG0yNXJTb1B6dkdmQkVNcElBNzhiaVVQMDBQbi1zZkJLZDRSaE1pVDVLNWVXUlNvdlpsVjQ2MmxLNVBzSDFNTjE0dzl5OEptd2Z4",
@@ -518,8 +678,8 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWV2bG92YlFZN0lyTzBJYUVMbmctWTVjNzVfY3oxU1E2TEVzNmQ4SElaYm9XNzhCWlNCZ3N0WE1RMWFndHdKcTdNN0VtVGNoc1dsaFdhY3NGMUdsUldTUl9udlZlc19GVmJwdUExcWJkTG5Ub0tGTXU4Qm1qRWlZTGJNNERpdi1QWWhSdWhDRjBibkNXbTlBR1FnQ09yNFo5R2xld0R5WmRxOGMtb0dzS1FLSENpTnpCMzJfWUVWT20ySGE3eUE?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
       "id": "CBMiiwFBVV95cUxPb2ZYOUVBQm9pTUtBZ1dnZ2xZOTN1V3gwdjZoOWdpbXNzUlpJNFAyc3dMcG9UTTVlSVFqb1Q3TTFwSVFMN1dBN0dOMWJrZWVQcVZXSC1wZ0FHR18zZmFhQldzQU85SUFtVDl0QnR0bHFaRDhHSW02WUM0bnFWd1VzenREcFNROVcxVEtB",
@@ -538,8 +698,8 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb2ZYOUVBQm9pTUtBZ1dnZ2xZOTN1V3gwdjZoOWdpbXNzUlpJNFAyc3dMcG9UTTVlSVFqb1Q3TTFwSVFMN1dBN0dOMWJrZWVQcVZXSC1wZ0FHR18zZmFhQldzQU85SUFtVDl0QnR0bHFaRDhHSW02WUM0bnFWd1VzenREcFNROVcxVEtB?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
+      "seenCount": 2
     },
     {
       "id": "CBMihwFBVV95cUxOSk5wWkEzRi1hOURpb20tal9iVzBrdXdmSnFkU1RpLWNzNjVPa1kyMFdRdHF0eENtNDVKUXFNRHZPbzVjUU8xanBwZG1vSGZWTkVqdFF1OG9ZMUVEaWJzUGlIMnVwZjNVX3B6Zy00TFpfRTBROGtIMzI0YUE2Sl9yZUZVdkJrZDg",
@@ -558,168 +718,8 @@
       "sourceMatchScore": 8,
       "key": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSk5wWkEzRi1hOURpb20tal9iVzBrdXdmSnFkU1RpLWNzNjVPa1kyMFdRdHF0eENtNDVKUXFNRHZPbzVjUU8xanBwZG1vSGZWTkVqdFF1OG9ZMUVEaWJzUGlIMnVwZjNVX3B6Zy00TFpfRTBROGtIMzI0YUE2Sl9yZUZVdkJrZDg?oc=5",
       "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
-    },
-    {
-      "id": "CBMirwFBVV95cUxQcjd1UzBITVZ6SDZNXzFZSHlSb2NsNWYyME1JTmpSZTZhQkFsdXVPOXR1YXZlLUQ0S3FZcDlJQWNxeDZGYzFYRVhDaHV5ZHh6VnY1eTJMR1FvcTdodzVBeXR6bWVzb1N5Wm55dkZhM2FoU2tBTGlVd0JEYmpTWlZQVks1MDlvM1hiZ0VtdXYyRXh0MmtNT1FtZXpXalhKV2dnSEhuOTNzNXFpeDVIYVN3",
-      "title": "Anthropic filters out select training data that could turn Claude against the company - The Decoder",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjd1UzBITVZ6SDZNXzFZSHlSb2NsNWYyME1JTmpSZTZhQkFsdXVPOXR1YXZlLUQ0S3FZcDlJQWNxeDZGYzFYRVhDaHV5ZHh6VnY1eTJMR1FvcTdodzVBeXR6bWVzb1N5Wm55dkZhM2FoU2tBTGlVd0JEYmpTWlZQVks1MDlvM1hiZ0VtdXYyRXh0MmtNT1FtZXpXalhKV2dnSEhuOTNzNXFpeDVIYVN3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjd1UzBITVZ6SDZNXzFZSHlSb2NsNWYyME1JTmpSZTZhQkFsdXVPOXR1YXZlLUQ0S3FZcDlJQWNxeDZGYzFYRVhDaHV5ZHh6VnY1eTJMR1FvcTdodzVBeXR6bWVzb1N5Wm55dkZhM2FoU2tBTGlVd0JEYmpTWlZQVks1MDlvM1hiZ0VtdXYyRXh0MmtNT1FtZXpXalhKV2dnSEhuOTNzNXFpeDVIYVN3?oc=5\" target=\"_blank\">Anthropic filters out select training data that could turn Claude against the company</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Decoder</font>",
-      "publishedAt": "2026-12-22T14:47:18.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjd1UzBITVZ6SDZNXzFZSHlSb2NsNWYyME1JTmpSZTZhQkFsdXVPOXR1YXZlLUQ0S3FZcDlJQWNxeDZGYzFYRVhDaHV5ZHh6VnY1eTJMR1FvcTdodzVBeXR6bWVzb1N5Wm55dkZhM2FoU2tBTGlVd0JEYmpTWl",
-      "score": 76,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjd1UzBITVZ6SDZNXzFZSHlSb2NsNWYyME1JTmpSZTZhQkFsdXVPOXR1YXZlLUQ0S3FZcDlJQWNxeDZGYzFYRVhDaHV5ZHh6VnY1eTJMR1FvcTdodzVBeXR6bWVzb1N5Wm55dkZhM2FoU2tBTGlVd0JEYmpTWlZQVks1MDlvM1hiZ0VtdXYyRXh0MmtNT1FtZXpXalhKV2dnSEhuOTNzNXFpeDVIYVN3?oc=5",
-      "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
-    },
-    {
-      "id": "CBMimAFBVV95cUxNaFRRR25hOXUtRzh1M1BsQU96RHZWN0hrd2doSEhCYjFOckVzVFJWRE9Zc1N3UjJGNW5RRmg4NF9GQURDeWt1X2J6NVdGVFJhdFQ5VXU0ejFVR3NCdWxCNHBJU2hSVXRoajhrTm5qQmsyQWRVOGtDdmF6a280RjEyNUJXRlJXTFRxbGVsZDhQMFdJdEN3Ym5rNg",
-      "title": "‘DeClaude’ Boycott Explained as Anthropic Launches New Models - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFRRR25hOXUtRzh1M1BsQU96RHZWN0hrd2doSEhCYjFOckVzVFJWRE9Zc1N3UjJGNW5RRmg4NF9GQURDeWt1X2J6NVdGVFJhdFQ5VXU0ejFVR3NCdWxCNHBJU2hSVXRoajhrTm5qQmsyQWRVOGtDdmF6a280RjEyNUJXRlJXTFRxbGVsZDhQMFdJdEN3Ym5rNg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFRRR25hOXUtRzh1M1BsQU96RHZWN0hrd2doSEhCYjFOckVzVFJWRE9Zc1N3UjJGNW5RRmg4NF9GQURDeWt1X2J6NVdGVFJhdFQ5VXU0ejFVR3NCdWxCNHBJU2hSVXRoajhrTm5qQmsyQWRVOGtDdmF6a280RjEyNUJXRlJXTFRxbGVsZDhQMFdJdEN3Ym5rNg?oc=5\" target=\"_blank\">‘DeClaude’ Boycott Explained as Anthropic Launches New Models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
-      "publishedAt": "2026-12-22T14:31:00.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFRRR25hOXUtRzh1M1BsQU96RHZWN0hrd2doSEhCYjFOckVzVFJWRE9Zc1N3UjJGNW5RRmg4NF9GQURDeWt1X2J6NVdGVFJhdFQ5VXU0ejFVR3NCdWxCNHBJU2hSVXRoajhrTm5qQmsyQWRVOGtDdmF6a280Rj",
-      "score": 76,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFRRR25hOXUtRzh1M1BsQU96RHZWN0hrd2doSEhCYjFOckVzVFJWRE9Zc1N3UjJGNW5RRmg4NF9GQURDeWt1X2J6NVdGVFJhdFQ5VXU0ejFVR3NCdWxCNHBJU2hSVXRoajhrTm5qQmsyQWRVOGtDdmF6a280RjEyNUJXRlJXTFRxbGVsZDhQMFdJdEN3Ym5rNg?oc=5",
-      "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
-    },
-    {
-      "id": "CBMib0FVX3lxTE01MDF2TEFYb2s4OWlzaDZoT0ZUbWlJRFJGaE1jVHF3ZURjUmxjRG5RTDF5RmMzYmRuMHVRYk9VVTFieFQzT0h2WWxhZnlxbzVYM1JONUhUenVPX192OWlla2xoc3RwVlpkN05ZaGtTUQ",
-      "title": "Anthropic Has a New Top-Ranked Claude, So Why Did Its Stock Fall? - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01MDF2TEFYb2s4OWlzaDZoT0ZUbWlJRFJGaE1jVHF3ZURjUmxjRG5RTDF5RmMzYmRuMHVRYk9VVTFieFQzT0h2WWxhZnlxbzVYM1JONUhUenVPX192OWlla2xoc3RwVlpkN05ZaGtTUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE01MDF2TEFYb2s4OWlzaDZoT0ZUbWlJRFJGaE1jVHF3ZURjUmxjRG5RTDF5RmMzYmRuMHVRYk9VVTFieFQzT0h2WWxhZnlxbzVYM1JONUhUenVPX192OWlla2xoc3RwVlpkN05ZaGtTUQ?oc=5\" target=\"_blank\">Anthropic Has a New Top-Ranked Claude, So Why Did Its Stock Fall?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BeInCrypto</font>",
-      "publishedAt": "2026-12-22T14:11:48.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE01MDF2TEFYb2s4OWlzaDZoT0ZUbWlJRFJGaE1jVHF3ZURjUmxjRG5RTDF5RmMzYmRuMHVRYk9VVTFieFQzT0h2WWxhZnlxbzVYM1JONUhUenVPX192OWlla2xoc3RwVlpkN05ZaGtTUQ?oc=5\" target=\"_blan",
-      "score": 76,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01MDF2TEFYb2s4OWlzaDZoT0ZUbWlJRFJGaE1jVHF3ZURjUmxjRG5RTDF5RmMzYmRuMHVRYk9VVTFieFQzT0h2WWxhZnlxbzVYM1JONUhUenVPX192OWlla2xoc3RwVlpkN05ZaGtTUQ?oc=5",
-      "firstSeenAt": "2026-12-22T11:32:07.034Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
+      "lastSeenAt": "2026-12-23T00:27:05.941Z",
       "seenCount": 2
-    },
-    {
-      "id": "CBMipwFBVV95cUxNSHdJdkhkT3FfUHJkejZZRi1JVWhuLXBlMGhSVmY4Rm1YMFBRUFZOc0lsZHlPUDhzblUyYnVvWERIMEVoYW9tcnl5ODRyZkFqWmFyZnFhMWduM0FReDhjWDFfekpFTFBKZGNsUTk1ZjNheTdDWXBpSW5LTWdseU5NTjVWbjkzeUhvcjZuZklJc05fdVAxdVFpWDd5VlB5Q3gxX2dpVjdRcw",
-      "title": "While slowing down self-improving AI, Anthropic’s rulebook still talks to Claude like a sentient coworker - Digital Trends",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHdJdkhkT3FfUHJkejZZRi1JVWhuLXBlMGhSVmY4Rm1YMFBRUFZOc0lsZHlPUDhzblUyYnVvWERIMEVoYW9tcnl5ODRyZkFqWmFyZnFhMWduM0FReDhjWDFfekpFTFBKZGNsUTk1ZjNheTdDWXBpSW5LTWdseU5NTjVWbjkzeUhvcjZuZklJc05fdVAxdVFpWDd5VlB5Q3gxX2dpVjdRcw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHdJdkhkT3FfUHJkejZZRi1JVWhuLXBlMGhSVmY4Rm1YMFBRUFZOc0lsZHlPUDhzblUyYnVvWERIMEVoYW9tcnl5ODRyZkFqWmFyZnFhMWduM0FReDhjWDFfekpFTFBKZGNsUTk1ZjNheTdDWXBpSW5LTWdseU5NTjVWbjkzeUhvcjZuZklJc05fdVAxdVFpWDd5VlB5Q3gxX2dpVjdRcw?oc=5\" target=\"_blank\">While slowing down self-improving AI, Anthropic’s rulebook still talks to Claude like a sentient coworker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Digital Trends</font>",
-      "publishedAt": "2026-12-22T13:52:40.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHdJdkhkT3FfUHJkejZZRi1JVWhuLXBlMGhSVmY4Rm1YMFBRUFZOc0lsZHlPUDhzblUyYnVvWERIMEVoYW9tcnl5ODRyZkFqWmFyZnFhMWduM0FReDhjWDFfekpFTFBKZGNsUTk1ZjNheTdDWXBpSW5LTWdseU",
-      "score": 76,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHdJdkhkT3FfUHJkejZZRi1JVWhuLXBlMGhSVmY4Rm1YMFBRUFZOc0lsZHlPUDhzblUyYnVvWERIMEVoYW9tcnl5ODRyZkFqWmFyZnFhMWduM0FReDhjWDFfekpFTFBKZGNsUTk1ZjNheTdDWXBpSW5LTWdseU5NTjVWbjkzeUhvcjZuZklJc05fdVAxdVFpWDd5VlB5Q3gxX2dpVjdRcw?oc=5",
-      "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
-    },
-    {
-      "id": "CBMitwFBVV95cUxNTVhyOW1BaVgxZURWakwyTEZvZkFtWEx2ck1reDI2aTdwNzZPSjZYSVFXOFZuU2pGcHRCRS0zdFNXNktiNE1ncmFXM2NGTmNiUndZVFRJbWhlTnlQWmpWY19KLWQ3dWd0MVdBQVhscUctNC1YdGNFVjdhdEFWSjh5dnR3Y3pyc1lSWWVKak9SOE5nRjRsdUFDOFNwWUMwS20yMVI4cEFQOER0TWJNT0prZW9CTVhfNFU",
-      "title": "Anthropic’s Claude 5.6 models may quietly switch to older versions - Computerworld",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVhyOW1BaVgxZURWakwyTEZvZkFtWEx2ck1reDI2aTdwNzZPSjZYSVFXOFZuU2pGcHRCRS0zdFNXNktiNE1ncmFXM2NGTmNiUndZVFRJbWhlTnlQWmpWY19KLWQ3dWd0MVdBQVhscUctNC1YdGNFVjdhdEFWSjh5dnR3Y3pyc1lSWWVKak9SOE5nRjRsdUFDOFNwWUMwS20yMVI4cEFQOER0TWJNT0prZW9CTVhfNFU?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVhyOW1BaVgxZURWakwyTEZvZkFtWEx2ck1reDI2aTdwNzZPSjZYSVFXOFZuU2pGcHRCRS0zdFNXNktiNE1ncmFXM2NGTmNiUndZVFRJbWhlTnlQWmpWY19KLWQ3dWd0MVdBQVhscUctNC1YdGNFVjdhdEFWSjh5dnR3Y3pyc1lSWWVKak9SOE5nRjRsdUFDOFNwWUMwS20yMVI4cEFQOER0TWJNT0prZW9CTVhfNFU?oc=5\" target=\"_blank\">Anthropic’s Claude 5.6 models may quietly switch to older versions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Computerworld</font>",
-      "publishedAt": "2026-12-22T12:36:25.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVhyOW1BaVgxZURWakwyTEZvZkFtWEx2ck1reDI2aTdwNzZPSjZYSVFXOFZuU2pGcHRCRS0zdFNXNktiNE1ncmFXM2NGTmNiUndZVFRJbWhlTnlQWmpWY19KLWQ3dWd0MVdBQVhscUctNC1YdGNFVjdhdEFWSj",
-      "score": 76,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVhyOW1BaVgxZURWakwyTEZvZkFtWEx2ck1reDI2aTdwNzZPSjZYSVFXOFZuU2pGcHRCRS0zdFNXNktiNE1ncmFXM2NGTmNiUndZVFRJbWhlTnlQWmpWY19KLWQ3dWd0MVdBQVhscUctNC1YdGNFVjdhdEFWSjh5dnR3Y3pyc1lSWWVKak9SOE5nRjRsdUFDOFNwWUMwS20yMVI4cEFQOER0TWJNT0prZW9CTVhfNFU?oc=5",
-      "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
-    },
-    {
-      "id": "CBMilwFBVV95cUxOQmFxRHZUU1NxM3FtWEgwc2RaejFoazJnYXB4VVFLOER6SjlYYS1aS2lTaExWbkZfUDkyM3FnMDNQTmlNeUZuVWxqa0pSYm41Qzc5RDZ3RllCSnI1cVZDdk5LZUdXUDdrMWtGV1RYdElRM2JYaGdqbXlWNHM1SXdvYjd1X0N0dEw4WmpnVkxscjNQenRrc3pv",
-      "title": "Anthropic Tells Claude Not to Blow the Whistle Without Permission - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmFxRHZUU1NxM3FtWEgwc2RaejFoazJnYXB4VVFLOER6SjlYYS1aS2lTaExWbkZfUDkyM3FnMDNQTmlNeUZuVWxqa0pSYm41Qzc5RDZ3RllCSnI1cVZDdk5LZUdXUDdrMWtGV1RYdElRM2JYaGdqbXlWNHM1SXdvYjd1X0N0dEw4WmpnVkxscjNQenRrc3pv?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmFxRHZUU1NxM3FtWEgwc2RaejFoazJnYXB4VVFLOER6SjlYYS1aS2lTaExWbkZfUDkyM3FnMDNQTmlNeUZuVWxqa0pSYm41Qzc5RDZ3RllCSnI1cVZDdk5LZUdXUDdrMWtGV1RYdElRM2JYaGdqbXlWNHM1SXdvYjd1X0N0dEw4WmpnVkxscjNQenRrc3pv?oc=5\" target=\"_blank\">Anthropic Tells Claude Not to Blow the Whistle Without Permission</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
-      "publishedAt": "2026-12-22T12:12:00.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmFxRHZUU1NxM3FtWEgwc2RaejFoazJnYXB4VVFLOER6SjlYYS1aS2lTaExWbkZfUDkyM3FnMDNQTmlNeUZuVWxqa0pSYm41Qzc5RDZ3RllCSnI1cVZDdk5LZUdXUDdrMWtGV1RYdElRM2JYaGdqbXlWNHM1SX",
-      "score": 76,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmFxRHZUU1NxM3FtWEgwc2RaejFoazJnYXB4VVFLOER6SjlYYS1aS2lTaExWbkZfUDkyM3FnMDNQTmlNeUZuVWxqa0pSYm41Qzc5RDZ3RllCSnI1cVZDdk5LZUdXUDdrMWtGV1RYdElRM2JYaGdqbXlWNHM1SXdvYjd1X0N0dEw4WmpnVkxscjNQenRrc3pv?oc=5",
-      "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
-    },
-    {
-      "id": "CBMiigFBVV95cUxOQnVfTUJWVW1kc3FWQlhuSnBuNDhsN0drdWhiMWFNZkpLT04wcGdxbzFSN3ZNM1J6cS1iMkE1NmdHUlllLTAwMVNEenJuNUl1M1Fudk1lMkVqSks1bnVEbVRYak1LU0ZPczhpVHVMRkxrOUFkTjVGSnJhNkd3Xzl6eGNQVzY3SlUxVHc",
-      "title": "Anthropic blocks AI research on Claude, but not for itself - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnVfTUJWVW1kc3FWQlhuSnBuNDhsN0drdWhiMWFNZkpLT04wcGdxbzFSN3ZNM1J6cS1iMkE1NmdHUlllLTAwMVNEenJuNUl1M1Fudk1lMkVqSks1bnVEbVRYak1LU0ZPczhpVHVMRkxrOUFkTjVGSnJhNkd3Xzl6eGNQVzY3SlUxVHc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnVfTUJWVW1kc3FWQlhuSnBuNDhsN0drdWhiMWFNZkpLT04wcGdxbzFSN3ZNM1J6cS1iMkE1NmdHUlllLTAwMVNEenJuNUl1M1Fudk1lMkVqSks1bnVEbVRYak1LU0ZPczhpVHVMRkxrOUFkTjVGSnJhNkd3Xzl6eGNQVzY3SlUxVHc?oc=5\" target=\"_blank\">Anthropic blocks AI research on Claude, but not for itself</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnVfTUJWVW1kc3FWQlhuSnBuNDhsN0drdWhiMWFNZkpLT04wcGdxbzFSN3ZNM1J6cS1iMkE1NmdHUlllLTAwMVNEenJuNUl1M1Fudk1lMkVqSks1bnVEbVRYak1LU0ZPczhpVHVMRkxrOUFkTjVGSnJhNkd3Xz",
-      "score": 76,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnVfTUJWVW1kc3FWQlhuSnBuNDhsN0drdWhiMWFNZkpLT04wcGdxbzFSN3ZNM1J6cS1iMkE1NmdHUlllLTAwMVNEenJuNUl1M1Fudk1lMkVqSks1bnVEbVRYak1LU0ZPczhpVHVMRkxrOUFkTjVGSnJhNkd3Xzl6eGNQVzY3SlUxVHc?oc=5",
-      "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
-    },
-    {
-      "id": "CBMivgFBVV95cUxONVlfZTBaVW5fZ1hYU0pBZlpyeEpHRWFjbHBkUHVLQXhDRm9LRVN5WG9TNEplcjNhcldYZ3ljU3RyTGg2Y3E5cVFiWFN3dm5mQTlQWTg0bTRrc3dzQktLNmxKd09LM0NLV0FDa2I3blFpaTBjakhzenJXN0V2U2FzdzMzUVdWalpJU0g5ZGRfNm93OEtKNHpPTkxLOHZHQWdERUZQcklOU2NBZl9GVGw5eUljbXFmVS1taE9MNkF3",
-      "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 With Major Coding and Design Upgrades - The Mac Observer",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONVlfZTBaVW5fZ1hYU0pBZlpyeEpHRWFjbHBkUHVLQXhDRm9LRVN5WG9TNEplcjNhcldYZ3ljU3RyTGg2Y3E5cVFiWFN3dm5mQTlQWTg0bTRrc3dzQktLNmxKd09LM0NLV0FDa2I3blFpaTBjakhzenJXN0V2U2FzdzMzUVdWalpJU0g5ZGRfNm93OEtKNHpPTkxLOHZHQWdERUZQcklOU2NBZl9GVGw5eUljbXFmVS1taE9MNkF3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxONVlfZTBaVW5fZ1hYU0pBZlpyeEpHRWFjbHBkUHVLQXhDRm9LRVN5WG9TNEplcjNhcldYZ3ljU3RyTGg2Y3E5cVFiWFN3dm5mQTlQWTg0bTRrc3dzQktLNmxKd09LM0NLV0FDa2I3blFpaTBjakhzenJXN0V2U2FzdzMzUVdWalpJU0g5ZGRfNm93OEtKNHpPTkxLOHZHQWdERUZQcklOU2NBZl9GVGw5eUljbXFmVS1taE9MNkF3?oc=5\" target=\"_blank\">Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 With Major Coding and Design Upgrades</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Mac Observer</font>",
-      "publishedAt": "2026-12-22T11:56:20.000Z",
-      "sourceName": "Claude and Claude Code",
-      "category": "AI Models",
-      "tags": [
-        "Claude",
-        "Claude Code"
-      ],
-      "blurb": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxONVlfZTBaVW5fZ1hYU0pBZlpyeEpHRWFjbHBkUHVLQXhDRm9LRVN5WG9TNEplcjNhcldYZ3ljU3RyTGg2Y3E5cVFiWFN3dm5mQTlQWTg0bTRrc3dzQktLNmxKd09LM0NLV0FDa2I3blFpaTBjakhzenJXN0V2U2",
-      "score": 76,
-      "sourceMatchScore": 8,
-      "key": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONVlfZTBaVW5fZ1hYU0pBZlpyeEpHRWFjbHBkUHVLQXhDRm9LRVN5WG9TNEplcjNhcldYZ3ljU3RyTGg2Y3E5cVFiWFN3dm5mQTlQWTg0bTRrc3dzQktLNmxKd09LM0NLV0FDa2I3blFpaTBjakhzenJXN0V2U2FzdzMzUVdWalpJU0g5ZGRfNm93OEtKNHpPTkxLOHZHQWdERUZQcklOU2NBZl9GVGw5eUljbXFmVS1taE9MNkF3?oc=5",
-      "firstSeenAt": "2026-12-22T19:17:04.562Z",
-      "lastSeenAt": "2026-12-22T19:17:04.562Z",
-      "seenCount": 1
     }
   ]
 }
