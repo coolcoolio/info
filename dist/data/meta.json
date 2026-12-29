@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:56:51.421Z",
+  "generatedAt": "2026-12-29T12:28:24.855Z",
   "archiveAfterDays": 4,
   "dropAfterDays": 45,
   "totalStored": 400,
@@ -7,13 +7,13 @@
     {
       "title": "Hermes Agent",
       "ok": true,
-      "count": 46,
+      "count": 44,
       "error": null
     },
     {
       "title": "OpenClaw",
       "ok": true,
-      "count": 93,
+      "count": 94,
       "error": null
     },
     {
@@ -61,7 +61,7 @@
     {
       "title": "Hamburg",
       "ok": true,
-      "count": 98,
+      "count": 100,
       "error": null
     },
     {
